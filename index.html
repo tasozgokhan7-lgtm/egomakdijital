@@ -3,998 +3,213 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- SEO Meta Tags -->
-  <title>Web Tasarım Beylikdüzü & Esenyurt | Egomak Dijital</title>
-  <meta name="description" content="Beylikdüzü, Esenyurt ve İstanbul genelinde kurumsal web sitesi, e-ticaret ve SEO hizmetleri. Egomak Dijital ile işletmeniz Google'da öne çıksın. Ücretsiz teklif alın." />
-  <meta name="keywords" content="web tasarım, web sitesi yapımı, e-ticaret sitesi, kurumsal web sitesi, dijital ajans, SEO, mobil uyumlu site, egomak dijital, beylikdüzü web tasarım, beylikdüzü website, beylikdüzü internet sitesi, beylikdüzü web sitesi yapımı, esenyurt web tasarım, esenyurt website, esenyurt internet sitesi, esenyurt web sitesi, avcılar web tasarım, büyükçekmece web tasarım, küçükçekmece web tasarım, istanbul web tasarım, istanbul website, batı istanbul web tasarım" />
-  <meta name="author" content="Egomak Dijital" />
-  <meta name="robots" content="index, follow" />
+  <title>Egomak Dijital | Mobil Uygulama Geliştirme Stüdyosu</title>
+  <meta name="description" content="iOS ve Android uygulamaları geliştiriyoruz: Futbolcu Bul - Quiz, MyPet, Minik Takip, Manivue, StyleScan, Baby Moments." />
   <link rel="canonical" href="https://www.egomakdijital.com/" />
-
-  <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Egomak Dijital | Profesyonel Web Tasarım" />
-  <meta property="og:description" content="İşletmeniz için modern, hızlı ve SEO uyumlu web siteleri tasarlıyoruz. Hemen iletişime geçin!" />
-  <meta property="og:url" content="https://www.egomakdijital.com/" />
-  <meta property="og:site_name" content="Egomak Dijital" />
-  <meta property="og:locale" content="tr_TR" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Egomak Dijital | Profesyonel Web Tasarım" />
-  <meta name="twitter:description" content="İşletmeniz için modern, hızlı ve SEO uyumlu web siteleri tasarlıyoruz." />
-
-  <!-- JSON-LD Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Egomak Dijital",
-    "description": "Beylikdüzü, Esenyurt ve İstanbul genelinde profesyonel web tasarım ve dijital çözümler ajansı",
-    "url": "https://www.egomakdijital.com",
-    "telephone": "+905454298439",
-    "email": "egomak2025@gmail.com",
-    "sameAs": [],
-    "serviceType": ["Web Tasarım", "E-Ticaret", "SEO", "Kurumsal Web Sitesi", "İnternet Sitesi Yapımı"],
-    "areaServed": [
-      {"@type": "City", "name": "Beylikdüzü"},
-      {"@type": "City", "name": "Esenyurt"},
-      {"@type": "City", "name": "Avcılar"},
-      {"@type": "City", "name": "Büyükçekmece"},
-      {"@type": "City", "name": "Küçükçekmece"},
-      {"@type": "City", "name": "Bahçeşehir"},
-      {"@type": "City", "name": "Başakşehir"},
-      {"@type": "State", "name": "İstanbul"}
-    ],
-    "priceRange": "$$"
-  }
-  </script>
-
-  <link rel="icon" type="image/png" href="favicon.png" />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta property="og:title" content="Egomak Dijital | Mobil Uygulama Geliştirme Stüdyosu" />
+  <meta property="og:description" content="iOS ve Android uygulamaları geliştiriyoruz: Futbolcu Bul - Quiz, MyPet, Minik Takip, Manivue, StyleScan, Baby Moments." />
+  <meta name="theme-color" content="#0b0b17" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Jersey+15&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
   <script defer src="/_vercel/insights/script.js"></script>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18089638847"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-18089638847');
-  </script>
 </head>
 <body>
-
-  <!-- NAVİGASYON -->
-  <header class="header" id="header">
-    <nav class="nav container">
-      <a href="/" class="nav__logo">
-        <img src="logo.png" alt="Egomak Dijital" class="nav__logo-img" />
-      </a>
-      <ul class="nav__menu" id="navMenu">
-        <li><a href="#hizmetler" class="nav__link">Hizmetler</a></li>
-        <li><a href="#portfolyo" class="nav__link">Portfolyo</a></li>
-        <li><a href="#hakkimizda" class="nav__link">Hakkımızda</a></li>
-        <li><a href="blog/index.html" class="nav__link">Blog</a></li>
-        <li><a href="#iletisim" class="nav__link nav__link--cta">İletişim</a></li>
+  <header class="header">
+    <nav class="wrap nav">
+      <a href="/" class="logo"><svg class="px logo__px" viewBox="0 0 11 8" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="0" width="1" height="1" fill="#4ade80"/><rect x="8" y="0" width="1" height="1" fill="#4ade80"/><rect x="3" y="1" width="1" height="1" fill="#4ade80"/><rect x="7" y="1" width="1" height="1" fill="#4ade80"/><rect x="2" y="2" width="7" height="1" fill="#4ade80"/><rect x="1" y="3" width="2" height="1" fill="#4ade80"/><rect x="4" y="3" width="3" height="1" fill="#4ade80"/><rect x="8" y="3" width="2" height="1" fill="#4ade80"/><rect x="0" y="4" width="11" height="1" fill="#4ade80"/><rect x="0" y="5" width="1" height="1" fill="#4ade80"/><rect x="2" y="5" width="7" height="1" fill="#4ade80"/><rect x="10" y="5" width="1" height="1" fill="#4ade80"/><rect x="0" y="6" width="1" height="1" fill="#4ade80"/><rect x="2" y="6" width="1" height="1" fill="#4ade80"/><rect x="8" y="6" width="1" height="1" fill="#4ade80"/><rect x="10" y="6" width="1" height="1" fill="#4ade80"/><rect x="3" y="7" width="2" height="1" fill="#4ade80"/><rect x="6" y="7" width="2" height="1" fill="#4ade80"/></svg><span>EGOMAK<b>DİJİTAL</b></span></a>
+      <button class="burger" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menu">≡</button>
+      <ul class="menu" id="menu">
+        <li><a href="/#uygulamalar">Uygulamalar</a></li>
+        <li><a href="/#hakkimizda">Hakkımızda</a></li>
+        <li><a href="/destek.html">Destek</a></li>
+        <li><a href="/yasal.html">Yasal</a></li>
+        <li><a href="/#iletisim" class="menu__cta">İletişim</a></li>
       </ul>
-      <button class="nav__hamburger" id="hamburger" aria-label="Menü">
-        <span></span><span></span><span></span>
-      </button>
     </nav>
   </header>
-
   <main>
 
-    <!-- HERO -->
-    <section class="hero" id="hero">
-      <div class="hero__bg">
-        <div class="hero__blob hero__blob--1"></div>
-        <div class="hero__blob hero__blob--2"></div>
-        <div class="hero__grid"></div>
+  <section class="hero">
+    <canvas class="hero__sky" id="sky" aria-hidden="true"></canvas>
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow">MOBİL UYGULAMA STÜDYOSU<span class="blink">_</span></p>
+        <h1>Fikirleri <em>uygulamaya</em> dönüştürüyoruz.</h1>
+        <p class="lead">Oyundan bebek takibine, evcil hayvan asistanından yapay zekâ destekli stil analizine: iOS ve Android için kendi uygulamalarımızı tasarlıyor, geliştiriyor ve yayınlıyoruz.</p>
+        <div class="stores">
+          <a class="btn" href="#uygulamalar">▶ Uygulamaları gör</a>
+          <a class="btn btn--ghost" href="#iletisim">Bize yaz</a>
+        </div>
+        <dl class="stats">
+          <div><dt>Uygulama</dt><dd>6</dd></div>
+          <div><dt>App Store</dt><dd>4</dd></div>
+          <div><dt>Google Play</dt><dd>4</dd></div>
+        </dl>
       </div>
-      <div class="container hero__content">
-        <div class="hero__badge">Web Tasarım & Dijital Ajans</div>
-        <h1 class="hero__title">
-          İşletmenizi <span class="gradient-text">Dijitale Taşıyoruz</span>
-        </h1>
-        <p class="hero__desc">
-          Markanızı yansıtan, hızlı açılan ve Google'da üst sıralarda yer alan web siteleri tasarlıyoruz. Müşterileriniz sizi kolayca bulsun.
-        </p>
-        <div class="hero__actions">
-          <a href="#portfolyo" class="btn btn--primary">Çalışmalarımıza Bak</a>
-          <a href="#iletisim" class="btn btn--outline">Ücretsiz Teklif Al</a>
-        </div>
-        <div class="hero__stats">
-          <div class="stat">
-            <span class="stat__number">50+</span>
-            <span class="stat__label">Tamamlanan Proje</span>
-          </div>
-          <div class="stat__divider"></div>
-          <div class="stat">
-            <span class="stat__number">100%</span>
-            <span class="stat__label">Müşteri Memnuniyeti</span>
-          </div>
-          <div class="stat__divider"></div>
-          <div class="stat">
-            <span class="stat__number">3 Yıl</span>
-            <span class="stat__label">Deneyim</span>
-          </div>
-        </div>
-      </div>
-      <div class="hero__scroll">
-        <span>Keşfet</span>
-        <div class="scroll-arrow"></div>
-      </div>
-    </section>
-
-    <!-- HİZMETLER -->
-    <section class="section" id="hizmetler">
-      <div class="container">
-        <div class="section__header">
-          <span class="section__tag">Hizmetlerimiz</span>
-          <h2 class="section__title">Ne Yapıyoruz?</h2>
-          <p class="section__desc">İşletmenizin dijital dünyada güçlü bir varlık oluşturması için ihtiyaç duyduğu her şeyi sunuyoruz.</p>
-        </div>
-        <div class="services__grid">
-
-          <article class="service-card">
-            <div class="service-card__icon" style="background: linear-gradient(135deg, #2563eb, #1d4ed8);">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>
-              </svg>
-            </div>
-            <h3>Kurumsal Web Sitesi</h3>
-            <p>Markanızı profesyonelce yansıtan, mobil uyumlu ve hızlı kurumsal web siteleri. Ziyaretçileriniz müşteriye dönüşsün.</p>
-            <ul class="service-card__list">
-              <li>Mobil Uyumlu Tasarım</li>
-              <li>Hızlı Yükleme</li>
-              <li>CMS Entegrasyonu</li>
-            </ul>
-          </article>
-
-          <article class="service-card">
-            <div class="service-card__icon" style="background: linear-gradient(135deg, #059669, #047857);">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
-              </svg>
-            </div>
-            <h3>E-Ticaret Sitesi</h3>
-            <p>Ürünlerinizi online satmak için güvenli, kullanışlı ve dönüşüm odaklı e-ticaret siteleri kuruyoruz.</p>
-            <ul class="service-card__list">
-              <li>Güvenli Ödeme Sistemi</li>
-              <li>Ürün Yönetimi</li>
-              <li>Kargo Entegrasyonu</li>
-            </ul>
-          </article>
-
-          <article class="service-card">
-            <div class="service-card__icon" style="background: linear-gradient(135deg, #dc2626, #b91c1c);">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
-              </svg>
-            </div>
-            <h3>SEO Optimizasyonu</h3>
-            <p>Google'da üst sıralara çıkın. Web sitenizi arama motorlarına göre optimize ediyoruz. Organik trafik, gerçek müşteri demektir.</p>
-            <ul class="service-card__list">
-              <li>Anahtar Kelime Araştırması</li>
-              <li>Teknik SEO</li>
-              <li>İçerik Stratejisi</li>
-            </ul>
-          </article>
-
-          <article class="service-card">
-            <div class="service-card__icon" style="background: linear-gradient(135deg, #7c3aed, #6d28d9);">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
-              </svg>
-            </div>
-            <h3>İşletme Otomasyonları</h3>
-            <p>İş süreçlerinizi kolaylaştıran, zamandan tasarruf sağlayan akıllı otomasyon sistemleri kuruyoruz. Tekrar eden işleri azaltın, verimliliğinizi artırın.</p>
-            <ul class="service-card__list">
-              <li>Randevu & Takip Sistemleri</li>
-              <li>Stok & Sipariş Yönetimi</li>
-              <li>Otomatik Mesaj & Bildirimler</li>
-            </ul>
-          </article>
-
-          <article class="service-card">
-            <div class="service-card__icon" style="background: linear-gradient(135deg, #d97706, #b45309);">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
-              </svg>
-            </div>
-            <h3>Logo & Marka Tasarımı</h3>
-            <p>Markanızın kimliğini oluşturan logo, renk paleti ve kurumsal kimlik tasarımları yapıyoruz.</p>
-            <ul class="service-card__list">
-              <li>Logo Tasarımı</li>
-              <li>Kurumsal Kimlik</li>
-              <li>Sosyal Medya Görselleri</li>
-            </ul>
-          </article>
-
-          <article class="service-card">
-            <div class="service-card__icon" style="background: linear-gradient(135deg, #0891b2, #0e7490);">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
-              </svg>
-            </div>
-            <h3>Bakım & Destek</h3>
-            <p>Web sitenizin güncel, güvenli ve hızlı kalması için sürekli bakım ve teknik destek hizmeti sunuyoruz.</p>
-            <ul class="service-card__list">
-              <li>Güvenlik Güncellemeleri</li>
-              <li>Yedekleme</li>
-              <li>Teknik Destek</li>
-            </ul>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- PORTFOLYO -->
-    <section class="section section--alt" id="portfolyo">
-      <div class="container">
-        <div class="section__header">
-          <span class="section__tag">Portfolyomuz</span>
-          <h2 class="section__title">Yaptığımız Çalışmalar</h2>
-          <p class="section__desc">Her projeye özel yaklaşım, müşteri odaklı tasarım. İşte bazı çalışmalarımız.</p>
-        </div>
-
-        <div class="portfolio__filter">
-          <button class="filter-btn active" data-filter="all">Tümü</button>
-          <button class="filter-btn" data-filter="kurumsal">Kurumsal</button>
-          <button class="filter-btn" data-filter="eticaret">E-Ticaret</button>
-          <button class="filter-btn" data-filter="uygulama">Uygulama</button>
-        </div>
-
-        <div class="portfolio__grid">
-
-          <!-- AppMyPet -->
-          <article class="portfolio-card" data-category="uygulama">
-            <div class="browser-mockup">
-              <div class="browser-bar">
-                <div class="browser-dots">
-                  <span style="background:#ff5f57"></span>
-                  <span style="background:#febc2e"></span>
-                  <span style="background:#28c840"></span>
-                </div>
-                <div class="browser-url">appmypet.com</div>
-              </div>
-              <div class="browser-content" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
-                <div class="mockup-nav"></div>
-                <div class="mockup-hero">
-                  <div class="mockup-title" style="width:70%"></div>
-                  <div class="mockup-subtitle" style="width:50%"></div>
-                  <div class="mockup-btn"></div>
-                </div>
-                <div class="mockup-cards">
-                  <div class="mockup-card" style="background:rgba(255,255,255,0.2)"></div>
-                  <div class="mockup-card" style="background:rgba(255,255,255,0.2)"></div>
-                  <div class="mockup-card" style="background:rgba(255,255,255,0.2)"></div>
-                </div>
-                <div class="mockup-label">
-                  <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M4.5 11.5A.5.5 0 014 11V5a3 3 0 016 0v.5h4V5a3 3 0 016 0v6a.5.5 0 01-.5.5h-15zm7 2a2.5 2.5 0 100 5 2.5 2.5 0 000-5z"/></svg>
-                  App My Pet
-                </div>
-              </div>
-            </div>
-            <div class="portfolio-card__info">
-              <div class="portfolio-card__tags">
-                <span class="tag tag--purple">Uygulama</span>
-                <span class="tag tag--blue">UI/UX</span>
-              </div>
-              <h3>AppMyPet.com</h3>
-              <p>Evcil hayvan sahipleri için kapsamlı bir platform. Veteriner randevusu, sağlık takibi ve topluluk özellikleriyle.</p>
-              <a href="https://appmypet.com" target="_blank" rel="noopener noreferrer" class="portfolio-card__link">
-                Siteyi Gör
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- Kafe Sitesi — GERÇEK PROJE -->
-          <article class="portfolio-card" data-category="kurumsal">
-            <div class="browser-mockup">
-              <div class="browser-bar">
-                <div class="browser-dots">
-                  <span style="background:#ff5f57"></span>
-                  <span style="background:#febc2e"></span>
-                  <span style="background:#28c840"></span>
-                </div>
-                <div class="browser-url">kafesitesi.vercel.app</div>
-              </div>
-              <div class="browser-content" style="background: linear-gradient(135deg, #3d1f0a 0%, #7c4a1e 100%);">
-                <div class="mockup-nav" style="background:rgba(255,255,255,0.08)"></div>
-                <div class="mockup-hero" style="padding:8px 12px">
-                  <div style="background:rgba(212,175,110,0.8);height:8px;width:40%;border-radius:2px;margin-bottom:8px"></div>
-                  <div class="mockup-title" style="width:65%"></div>
-                  <div class="mockup-subtitle" style="width:50%"></div>
-                  <div class="mockup-btn" style="background:#d4af6e;width:80px"></div>
-                </div>
-                <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:5px;padding:0 10px 8px">
-                  <div style="background:rgba(212,175,110,0.25);border-radius:6px;height:40px;display:flex;align-items:center;justify-content:center;font-size:18px">☕</div>
-                  <div style="background:rgba(212,175,110,0.25);border-radius:6px;height:40px;display:flex;align-items:center;justify-content:center;font-size:18px">🍰</div>
-                  <div style="background:rgba(212,175,110,0.25);border-radius:6px;height:40px;display:flex;align-items:center;justify-content:center;font-size:18px">🥗</div>
-                  <div style="background:rgba(212,175,110,0.25);border-radius:6px;height:40px;display:flex;align-items:center;justify-content:center;font-size:18px">🧃</div>
-                </div>
-                <div class="mockup-label" style="background:rgba(212,175,110,0.9);color:#3d1f0a">
-                  <svg viewBox="0 0 24 24" fill="currentColor" width="16"><path d="M18.5 3H6c-1.1 0-2 .9-2 2v5.71c0 3.83 2.95 7.18 6.78 7.29 3.96.12 7.22-3.06 7.22-7v-1h.5c1.93 0 3.5-1.57 3.5-3.5S20.43 3 18.5 3z"/></svg>
-                  Kafe Sitesi
-                </div>
-              </div>
-            </div>
-            <div class="portfolio-card__info">
-              <div class="portfolio-card__tags">
-                <span class="tag tag--orange">Kurumsal</span>
-                <span class="tag tag--green">Admin Panel</span>
-              </div>
-              <h3>Kafe & Restoran Web Sitesi</h3>
-              <p>Admin panelinden menüyü kolayca güncelleyebildiğiniz, online rezervasyon ve dijital menü özellikli kafe sitesi.</p>
-              <a href="https://kafesitesi.vercel.app/" target="_blank" rel="noopener noreferrer" class="portfolio-card__link">
-                Siteyi Gör
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- Tuna Diş Kliniği — GERÇEK PROJE -->
-          <article class="portfolio-card" data-category="kurumsal">
-            <div class="browser-mockup">
-              <div class="browser-bar">
-                <div class="browser-dots">
-                  <span style="background:#ff5f57"></span>
-                  <span style="background:#febc2e"></span>
-                  <span style="background:#28c840"></span>
-                </div>
-                <div class="browser-url">tunadis.vercel.app</div>
-              </div>
-              <div class="browser-content" style="background: linear-gradient(135deg, #0369a1 0%, #0ea5e9 100%);">
-                <div class="mockup-nav" style="background:rgba(255,255,255,0.15)"></div>
-                <div class="mockup-hero" style="padding:10px 12px">
-                  <div style="background:rgba(255,255,255,0.8);height:7px;width:45%;border-radius:2px;margin-bottom:8px"></div>
-                  <div class="mockup-title" style="width:70%"></div>
-                  <div class="mockup-subtitle" style="width:55%"></div>
-                  <div class="mockup-btn" style="background:#fff;width:90px"></div>
-                </div>
-                <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:0 10px 8px">
-                  <div style="background:rgba(255,255,255,0.2);border-radius:6px;height:45px;display:flex;align-items:center;justify-content:center;font-size:18px">🦷</div>
-                  <div style="background:rgba(255,255,255,0.2);border-radius:6px;height:45px;display:flex;align-items:center;justify-content:center;font-size:18px">😁</div>
-                  <div style="background:rgba(255,255,255,0.2);border-radius:6px;height:45px;display:flex;align-items:center;justify-content:center;font-size:18px">🏥</div>
-                </div>
-                <div class="mockup-label" style="background:rgba(255,255,255,0.9);color:#0369a1">
-                  <svg viewBox="0 0 24 24" fill="currentColor" width="16"><path d="M19 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg>
-                  Diş Kliniği
-                </div>
-              </div>
-            </div>
-            <div class="portfolio-card__info">
-              <div class="portfolio-card__tags">
-                <span class="tag tag--blue">Kurumsal</span>
-                <span class="tag tag--green">Sağlık</span>
-              </div>
-              <h3>Tuna Diş Kliniği — Esenyurt</h3>
-              <p>Randevu sistemi, tedavi galerisi ve hasta yorumlarıyla donatılmış modern diş kliniği web sitesi.</p>
-              <a href="https://tunadis.vercel.app/" target="_blank" rel="noopener noreferrer" class="portfolio-card__link">
-                Siteyi Gör
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- Kuaför Sitesi — GERÇEK PROJE -->
-          <article class="portfolio-card" data-category="kurumsal">
-            <div class="browser-mockup">
-              <div class="browser-bar">
-                <div class="browser-dots">
-                  <span style="background:#ff5f57"></span>
-                  <span style="background:#febc2e"></span>
-                  <span style="background:#28c840"></span>
-                </div>
-                <div class="browser-url">kuaforsitesi.vercel.app</div>
-              </div>
-              <div class="browser-content" style="background: linear-gradient(135deg, #1a0a2e 0%, #6b21a8 100%);">
-                <div class="mockup-nav" style="background:rgba(255,255,255,0.08)"></div>
-                <div class="mockup-hero" style="padding:10px 12px">
-                  <div style="background:rgba(232,121,249,0.7);height:7px;width:35%;border-radius:2px;margin-bottom:8px"></div>
-                  <div class="mockup-title" style="width:70%"></div>
-                  <div class="mockup-subtitle" style="width:55%"></div>
-                  <div class="mockup-btn" style="background:#e879f9;width:90px"></div>
-                </div>
-                <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:0 10px 8px">
-                  <div style="background:rgba(232,121,249,0.2);border-radius:6px;height:45px;display:flex;align-items:center;justify-content:center;font-size:18px">✂️</div>
-                  <div style="background:rgba(232,121,249,0.2);border-radius:6px;height:45px;display:flex;align-items:center;justify-content:center;font-size:18px">💇</div>
-                  <div style="background:rgba(232,121,249,0.2);border-radius:6px;height:45px;display:flex;align-items:center;justify-content:center;font-size:18px">💅</div>
-                </div>
-                <div class="mockup-label" style="background:rgba(232,121,249,0.85);color:#1a0a2e">
-                  <svg viewBox="0 0 24 24" fill="currentColor" width="16"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
-                  Kuaför Sitesi
-                </div>
-              </div>
-            </div>
-            <div class="portfolio-card__info">
-              <div class="portfolio-card__tags">
-                <span class="tag tag--purple">Kurumsal</span>
-                <span class="tag tag--pink">Randevu</span>
-              </div>
-              <h3>Kuaför & Güzellik Salonu</h3>
-              <p>Online randevu sistemi, hizmet listesi ve fiyatlandırma ile donatılmış modern kuaför sitesi.</p>
-              <a href="https://kuaforsitesi.vercel.app/" target="_blank" rel="noopener noreferrer" class="portfolio-card__link">
-                Siteyi Gör
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- İlgi Vet — GERÇEK PROJE -->
-          <article class="portfolio-card" data-category="kurumsal">
-            <div class="browser-mockup">
-              <div class="browser-bar">
-                <div class="browser-dots">
-                  <span style="background:#ff5f57"></span>
-                  <span style="background:#febc2e"></span>
-                  <span style="background:#28c840"></span>
-                </div>
-                <div class="browser-url">ilgivet.vercel.app</div>
-              </div>
-              <div class="browser-content" style="background: linear-gradient(135deg, #0c4a6e 0%, #0ea5e9 100%);">
-                <div class="mockup-nav" style="background:rgba(255,255,255,0.1)"></div>
-                <div class="mockup-hero" style="padding:10px 12px">
-                  <div style="background:rgba(186,230,253,0.8);height:7px;width:40%;border-radius:2px;margin-bottom:8px"></div>
-                  <div class="mockup-title" style="width:65%"></div>
-                  <div class="mockup-subtitle" style="width:50%"></div>
-                  <div class="mockup-btn" style="background:#38bdf8;width:85px"></div>
-                </div>
-                <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:5px;padding:0 10px 8px">
-                  <div style="background:rgba(186,230,253,0.2);border-radius:6px;height:40px;display:flex;align-items:center;justify-content:center;font-size:16px">🐶</div>
-                  <div style="background:rgba(186,230,253,0.2);border-radius:6px;height:40px;display:flex;align-items:center;justify-content:center;font-size:16px">🐱</div>
-                  <div style="background:rgba(186,230,253,0.2);border-radius:6px;height:40px;display:flex;align-items:center;justify-content:center;font-size:16px">🐾</div>
-                  <div style="background:rgba(186,230,253,0.2);border-radius:6px;height:40px;display:flex;align-items:center;justify-content:center;font-size:16px">💉</div>
-                </div>
-                <div class="mockup-label" style="background:rgba(56,189,248,0.9);color:#0c4a6e">
-                  <svg viewBox="0 0 24 24" fill="currentColor" width="16"><path d="M10.5 13.5c.28 1.53 1.27 2.87 2.5 3.5v4l4-4h3c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h6.5v-3.5z"/></svg>
-                  Veteriner Klinik
-                </div>
-              </div>
-            </div>
-            <div class="portfolio-card__info">
-              <div class="portfolio-card__tags">
-                <span class="tag tag--blue">Kurumsal</span>
-                <span class="tag tag--green">Veteriner</span>
-              </div>
-              <h3>İlgi Veteriner Kliniği</h3>
-              <p>Online randevu, hizmetler ve ekip sayfasıyla modern veteriner klinik web sitesi.</p>
-              <a href="https://ilgivet.vercel.app/home-page" target="_blank" rel="noopener noreferrer" class="portfolio-card__link">
-                Siteyi Gör
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="portfolio-card" data-category="kurumsal">
-            <div class="portfolio-card__visual" style="background: linear-gradient(135deg, #1a3a5c 0%, #2d6a9f 100%);">
-              <div class="browser-mockup">
-                <div class="browser-bar">
-                  <div class="browser-dots"><span></span><span></span><span></span></div>
-                  <div class="browser-url">hukukburosuornk.vercel.app</div>
-                </div>
-                <div class="browser-content">
-                  <div class="mockup-hero" style="background:rgba(255,255,255,0.1);height:60px;margin-bottom:8px;border-radius:4px;display:flex;align-items:center;padding:0 12px;">
-                    <div style="width:60px;height:10px;background:rgba(255,255,255,0.5);border-radius:2px;margin-right:8px;"></div>
-                    <div style="width:40px;height:8px;background:rgba(255,255,255,0.3);border-radius:2px;"></div>
-                  </div>
-                  <div class="mockup-cards">
-                    <div class="mockup-card" style="background:rgba(255,255,255,0.15)"></div>
-                    <div class="mockup-card" style="background:rgba(255,255,255,0.15)"></div>
-                    <div class="mockup-card" style="background:rgba(255,255,255,0.15)"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="portfolio-card__info">
-              <div class="portfolio-card__tags">
-                <span class="tag tag--blue">Kurumsal</span>
-                <span class="tag tag--green">Hukuk</span>
-              </div>
-              <h3>Hukuk Bürosu</h3>
-              <p>Avukatlık bürosu için profesyonel, kurumsal imaj oluşturan hizmet tanıtım web sitesi.</p>
-              <a href="https://hukukburosuornk.vercel.app/" target="_blank" rel="noopener noreferrer" class="portfolio-card__link">
-                Siteyi Gör
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="portfolio-card" data-category="uygulama">
-            <div class="portfolio-card__visual" style="background: linear-gradient(135deg, #f9a8d4 0%, #ec4899 100%);">
-              <div class="browser-mockup">
-                <div class="browser-bar">
-                  <div class="browser-dots"><span></span><span></span><span></span></div>
-                  <div class="browser-url">bebekisimleri.online</div>
-                </div>
-                <div class="browser-content">
-                  <div class="mockup-hero" style="background:rgba(255,255,255,0.15);height:60px;margin-bottom:8px;border-radius:4px;display:flex;align-items:center;padding:0 12px;">
-                    <div style="width:60px;height:10px;background:rgba(255,255,255,0.6);border-radius:2px;margin-right:8px;"></div>
-                    <div style="width:40px;height:8px;background:rgba(255,255,255,0.4);border-radius:2px;"></div>
-                  </div>
-                  <div class="mockup-cards">
-                    <div class="mockup-card" style="background:rgba(255,255,255,0.2)"></div>
-                    <div class="mockup-card" style="background:rgba(255,255,255,0.2)"></div>
-                    <div class="mockup-card" style="background:rgba(255,255,255,0.2)"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="portfolio-card__info">
-              <div class="portfolio-card__tags">
-                <span class="tag tag--blue">Web Uygulaması</span>
-                <span class="tag tag--green">İçerik</span>
-              </div>
-              <h3>Bebek İsimleri</h3>
-              <p>Binlerce bebek ismini anlamı ve köküyle listeleyen kapsamlı bir rehber web sitesi.</p>
-              <a href="https://bebekisimleri.online/" target="_blank" rel="noopener noreferrer" class="portfolio-card__link">
-                Siteyi Gör
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="portfolio-card" data-category="uygulama">
-            <div class="portfolio-card__visual" style="background: linear-gradient(135deg, #1e3a5f 0%, #e63946 100%);">
-              <div class="browser-mockup">
-                <div class="browser-bar">
-                  <div class="browser-dots"><span></span><span></span><span></span></div>
-                  <div class="browser-url">cezahesaplama.online</div>
-                </div>
-                <div class="browser-content">
-                  <div class="mockup-hero" style="background:rgba(255,255,255,0.1);height:60px;margin-bottom:8px;border-radius:4px;display:flex;align-items:center;padding:0 12px;">
-                    <div style="width:60px;height:10px;background:rgba(255,255,255,0.5);border-radius:2px;margin-right:8px;"></div>
-                    <div style="width:40px;height:8px;background:rgba(255,255,255,0.3);border-radius:2px;"></div>
-                  </div>
-                  <div class="mockup-cards">
-                    <div class="mockup-card" style="background:rgba(255,255,255,0.15)"></div>
-                    <div class="mockup-card" style="background:rgba(255,255,255,0.15)"></div>
-                    <div class="mockup-card" style="background:rgba(255,255,255,0.15)"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="portfolio-card__info">
-              <div class="portfolio-card__tags">
-                <span class="tag tag--blue">Web Uygulaması</span>
-                <span class="tag tag--green">Hukuk</span>
-              </div>
-              <h3>Ceza Hesaplama</h3>
-              <p>Hukuki ceza sürelerini kolayca hesaplamaya yarayan pratik bir online araç sitesi.</p>
-              <a href="https://cezahesaplama.online/" target="_blank" rel="noopener noreferrer" class="portfolio-card__link">
-                Siteyi Gör
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="portfolio-card" data-category="uygulama">
-            <div class="portfolio-card__visual" style="background: linear-gradient(135deg, #7b2d8b 0%, #c0392b 100%);">
-              <div class="browser-mockup">
-                <div class="browser-bar">
-                  <div class="browser-dots"><span></span><span></span><span></span></div>
-                  <div class="browser-url">hatiratopla.com</div>
-                </div>
-                <div class="browser-content">
-                  <div class="mockup-hero" style="background:rgba(255,255,255,0.1);height:60px;margin-bottom:8px;border-radius:4px;display:flex;align-items:center;padding:0 12px;">
-                    <div style="width:60px;height:10px;background:rgba(255,255,255,0.5);border-radius:2px;margin-right:8px;"></div>
-                    <div style="width:40px;height:8px;background:rgba(255,255,255,0.3);border-radius:2px;"></div>
-                  </div>
-                  <div class="mockup-cards">
-                    <div class="mockup-card" style="background:rgba(255,255,255,0.15)"></div>
-                    <div class="mockup-card" style="background:rgba(255,255,255,0.15)"></div>
-                    <div class="mockup-card" style="background:rgba(255,255,255,0.15)"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="portfolio-card__info">
-              <div class="portfolio-card__tags">
-                <span class="tag tag--blue">Web Uygulaması</span>
-                <span class="tag tag--green">Sosyal</span>
-              </div>
-              <h3>Hatıra Topla</h3>
-              <p>Özel anıları dijital ortamda toplayan ve paylaşan modern bir sosyal web platformu.</p>
-              <a href="https://www.hatiratopla.com/" target="_blank" rel="noopener noreferrer" class="portfolio-card__link">
-                Siteyi Gör
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="portfolio-card" data-category="kurumsal">
-            <div class="portfolio-card__visual" style="background: linear-gradient(135deg, #f59e0b 0%, #fb923c 100%);">
-              <div class="browser-mockup">
-                <div class="browser-bar">
-                  <div class="browser-dots"><span></span><span></span><span></span></div>
-                  <div class="browser-url">anaokulu-phi.vercel.app</div>
-                </div>
-                <div class="browser-content">
-                  <div class="mockup-hero" style="background:rgba(255,255,255,0.15);height:60px;margin-bottom:8px;border-radius:4px;display:flex;align-items:center;padding:0 12px;">
-                    <div style="width:60px;height:10px;background:rgba(255,255,255,0.6);border-radius:2px;margin-right:8px;"></div>
-                    <div style="width:40px;height:8px;background:rgba(255,255,255,0.4);border-radius:2px;"></div>
-                  </div>
-                  <div class="mockup-cards">
-                    <div class="mockup-card" style="background:rgba(255,255,255,0.2)"></div>
-                    <div class="mockup-card" style="background:rgba(255,255,255,0.2)"></div>
-                    <div class="mockup-card" style="background:rgba(255,255,255,0.2)"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="portfolio-card__info">
-              <div class="portfolio-card__tags">
-                <span class="tag tag--blue">Kurumsal</span>
-                <span class="tag tag--green">Eğitim</span>
-              </div>
-              <h3>Anaokulu Web Sitesi Tasarımları</h3>
-              <p>Anaokulları için sıcak, güven veren ve veli iletişimini kolaylaştıran özel web sitesi tasarımı.</p>
-              <a href="https://anaokulu-phi.vercel.app/" target="_blank" rel="noopener noreferrer" class="portfolio-card__link">
-                Siteyi Gör
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </article>
-
-        </div>
-
-        <div class="portfolio__more">
-          <p>Daha fazla çalışma görmek ister misiniz?</p>
-          <a href="#iletisim" class="btn btn--primary">Bizimle İletişime Geçin</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- SÜREÇ -->
-    <section class="section" id="hakkimizda">
-      <div class="container">
-        <div class="section__header">
-          <span class="section__tag">Nasıl Çalışıyoruz</span>
-          <h2 class="section__title">Proje Sürecimiz</h2>
-          <p class="section__desc">Baştan sona şeffaf ve hızlı bir süreçle projenizi hayata geçiriyoruz.</p>
-        </div>
-        <div class="process__grid">
-          <div class="process-step">
-            <div class="process-step__number">01</div>
-            <h3>Keşif & Analiz</h3>
-            <p>İşletmenizi, hedeflerinizi ve rakiplerinizi analiz ediyoruz. Size özel bir strateji oluşturuyoruz.</p>
-          </div>
-          <div class="process-step">
-            <div class="process-step__number">02</div>
-            <h3>Tasarım</h3>
-            <p>Markanıza özel, modern ve kullanıcı dostu bir tasarım hazırlıyoruz. Onayınıza sunuyoruz.</p>
-          </div>
-          <div class="process-step">
-            <div class="process-step__number">03</div>
-            <h3>Geliştirme</h3>
-            <p>Tasarımı hızlı, güvenli ve SEO uyumlu kodla hayata geçiriyoruz. Mobil uyumluluk sağlıyoruz.</p>
-          </div>
-          <div class="process-step">
-            <div class="process-step__number">04</div>
-            <h3>Yayın & Destek</h3>
-            <p>Sitenizi yayına alıyoruz ve sonrasında teknik destek sağlıyoruz. Yalnız değilsiniz.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- BLOG -->
-    <section class="section section--alt" id="blog">
-      <div class="container">
-        <div class="section__header">
-          <span class="section__tag">Blog</span>
-          <h2 class="section__title">Dijital Dünyadan İpuçları</h2>
-          <p class="section__desc">Web tasarım, SEO ve dijital pazarlama hakkında faydalı içerikler.</p>
-        </div>
-        <div class="blog__grid">
-
-          <article class="blog-card">
-            <div class="blog-card__img" style="background: linear-gradient(135deg, #2563eb, #7c3aed);">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-            </div>
-            <div class="blog-card__body">
-              <span class="blog-card__cat">SEO</span>
-              <h3><a href="blog/web-siteniz-google-da-neden-gorunmuyor.html">Web Siteniz Google'da Neden Görünmüyor?</a></h3>
-              <p>Google'da üst sıralarda yer almak için dikkat etmeniz gereken 7 kritik faktör.</p>
-              <div class="blog-card__meta">
-                <span>10 Nisan 2026</span>
-                <span>5 dk okuma</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="blog-card">
-            <div class="blog-card__img" style="background: linear-gradient(135deg, #059669, #0891b2);">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
-            </div>
-            <div class="blog-card__body">
-              <span class="blog-card__cat">Web Tasarım</span>
-              <h3><a href="blog/iyi-web-sitesinin-ozellikleri.html">İyi Bir Web Sitesinin 10 Özelliği</a></h3>
-              <p>Ziyaretçileri müşteriye dönüştüren başarılı web sitelerinin ortak özellikleri nelerdir?</p>
-              <div class="blog-card__meta">
-                <span>5 Nisan 2026</span>
-                <span>7 dk okuma</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="blog-card">
-            <div class="blog-card__img" style="background: linear-gradient(135deg, #dc2626, #d97706);">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
-            </div>
-            <div class="blog-card__body">
-              <span class="blog-card__cat">E-Ticaret</span>
-              <h3><a href="blog/eticaret-sitesi-acmak-icin-bilmeniz-gerekenler.html">E-Ticaret Sitesi Açmak İçin Bilmeniz Gerekenler</a></h3>
-              <p>Kendi online mağazanızı kurmadan önce göz önünde bulundurmanız gereken tüm adımlar.</p>
-              <div class="blog-card__meta">
-                <span>1 Nisan 2026</span>
-                <span>8 dk okuma</span>
-              </div>
-            </div>
-          </article>
-
-        </div>
-        <div class="blog__more">
-          <a href="blog/index.html" class="btn btn--outline">Tüm Yazıları Gör</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- NEDEN BİZ -->
-    <section class="section why-us">
-      <div class="container">
-        <div class="why-us__inner">
-          <div class="why-us__text">
-            <span class="section__tag">Neden Biz?</span>
-            <h2 class="section__title" style="text-align:left">Fark Yaratan Detaylar</h2>
-            <p>Sadece web sitesi yapmıyoruz — işletmenizin dijitaldeki temsilini oluşturuyoruz. Her proje bize özgün, her müşteri bize değerli.</p>
-            <ul class="why-list">
-              <li>
-                <div class="why-list__icon">✓</div>
-                <div>
-                  <strong>Hızlı Teslimat</strong>
-                  <p>Çoğu proje 1-2 hafta içinde teslim edilir.</p>
-                </div>
-              </li>
-              <li>
-                <div class="why-list__icon">✓</div>
-                <div>
-                  <strong>SEO Odaklı Geliştirme</strong>
-                  <p>Her site baştan SEO düşünülerek kodlanır.</p>
-                </div>
-              </li>
-              <li>
-                <div class="why-list__icon">✓</div>
-                <div>
-                  <strong>Revizyon Hakları</strong>
-                  <p>Projeniz bitene kadar istediğiniz değişiklikleri yapıyoruz.</p>
-                </div>
-              </li>
-              <li>
-                <div class="why-list__icon">✓</div>
-                <div>
-                  <strong>Sonrası da Yanınızdayız</strong>
-                  <p>Yayın sonrası teknik destek ve bakım hizmeti.</p>
-                </div>
-              </li>
-            </ul>
-          </div>
-          <div class="why-us__visual">
-            <div class="why-visual-card">
-              <div class="why-visual-card__row">
-                <div class="why-visual-card__icon" style="background:#dbeafe">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" width="20"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-                </div>
-                <div>
-                  <div style="font-weight:600;font-size:.9rem">Ortalama Yükleme Hızı</div>
-                  <div style="color:#2563eb;font-weight:700;font-size:1.3rem">&lt; 2 saniye</div>
-                </div>
-              </div>
-              <div class="why-visual-card__row">
-                <div class="why-visual-card__icon" style="background:#d1fae5">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2" width="20"><polyline points="20 6 9 17 4 12"/></svg>
-                </div>
-                <div>
-                  <div style="font-weight:600;font-size:.9rem">Mobil Uyumluluk</div>
-                  <div style="color:#059669;font-weight:700;font-size:1.3rem">%100</div>
-                </div>
-              </div>
-              <div class="why-visual-card__row">
-                <div class="why-visual-card__icon" style="background:#fef3c7">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2" width="20"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                </div>
-                <div>
-                  <div style="font-weight:600;font-size:.9rem">Müşteri Memnuniyeti</div>
-                  <div style="color:#d97706;font-weight:700;font-size:1.3rem">5/5 Yıldız</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- İLETİŞİM -->
-    <section class="section section--dark" id="iletisim">
-      <div class="container">
-        <div class="section__header">
-          <span class="section__tag section__tag--light">İletişim</span>
-          <h2 class="section__title" style="color:#fff">Hemen Başlayalım</h2>
-          <p class="section__desc" style="color:#94a3b8">Projeniz hakkında konuşmak için bize ulaşın. Ücretsiz danışmanlık yapıyoruz.</p>
-        </div>
-        <div class="contact__grid">
-          <div class="contact__info">
-            <div class="contact-item">
-              <div class="contact-item__icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .5h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.63a16 16 0 006.29 6.29l1.45-1.45a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0121.5 16l.42.92z"/></svg>
-              </div>
-              <div>
-                <span class="contact-item__label">Telefon</span>
-                <a href="tel:+905454298439" class="contact-item__value">+90 545 429 84 39</a>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-item__icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              </div>
-              <div>
-                <span class="contact-item__label">E-Posta</span>
-                <a href="mailto:egomak2025@gmail.com" class="contact-item__value">egomak2025@gmail.com</a>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-item__icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              </div>
-              <div>
-                <span class="contact-item__label">Çalışma Saatleri</span>
-                <span class="contact-item__value">Hft. içi 09:00 – 18:00</span>
-              </div>
-            </div>
-            <div class="contact__cta-links">
-              <a href="tel:+905454298439" class="btn btn--primary">Hemen Ara</a>
-              <a href="mailto:egomak2025@gmail.com" class="btn btn--outline-light">Mail Gönder</a>
-              <a href="https://wa.me/905454298439?text=Merhaba%2C%20web%20sitesi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">
-                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.535 5.858L.057 23.7a.75.75 0 00.919.938l5.998-1.47A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.75 9.75 0 01-4.964-1.355l-.356-.214-3.696.906.937-3.598-.232-.372A9.75 9.75 0 1112 21.75z"/></svg>
-                WhatsApp
-              </a>
-            </div>
-          </div>
-
-          <form class="contact__form" id="contactForm" action="https://formspree.io/f/mgorevaa" method="POST" novalidate>
-            <div class="form-group">
-              <label for="name">Ad Soyad</label>
-              <input type="text" id="name" name="name" placeholder="Adınız ve soyadınız" required />
-            </div>
-            <div class="form-group">
-              <label for="email">E-Posta</label>
-              <input type="email" id="email" name="email" placeholder="ornek@mail.com" required />
-            </div>
-            <div class="form-group">
-              <label for="phone">Telefon</label>
-              <input type="tel" id="phone" name="phone" placeholder="05XX XXX XX XX" />
-            </div>
-            <div class="form-group">
-              <label for="subject">Konu</label>
-              <select id="subject" name="subject">
-                <option value="">Konu seçin...</option>
-                <option value="kurumsal">Kurumsal Web Sitesi</option>
-                <option value="eticaret">E-Ticaret Sitesi</option>
-                <option value="seo">SEO Hizmeti</option>
-                <option value="otomasyon">İşletme Otomasyonu</option>
-                <option value="diger">Diğer</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="message">Mesajınız</label>
-              <textarea id="message" name="message" rows="4" placeholder="Projeniz hakkında kısaca bilgi verin..." required></textarea>
-            </div>
-            <input type="hidden" name="_subject" value="Egomak Dijital - Yeni Proje Talebi" />
-            <input type="hidden" name="_replyto" id="replyto" value="" />
-            <div class="form-group form-group--consent">
-              <label class="consent-label">
-                <input type="checkbox" id="kvkkConsent" name="kvkk_consent" required />
-                <span>Kişisel verilerimin işlenmesine ilişkin <a href="/aydinlatma-metni.html" target="_blank" rel="noopener noreferrer">Aydınlatma Metni</a>'ni okudum ve kabul ediyorum.</span>
-              </label>
-            </div>
-            <button type="submit" class="btn btn--primary btn--full" id="submitBtn">Mesaj Gönder</button>
-            <p class="form__note" id="formNote">Genellikle 24 saat içinde geri dönüş yapıyoruz.</p>
-            <p class="form__success" id="formSuccess" style="display:none;color:#86efac;text-align:center;font-weight:600;margin-top:12px">✓ Mesajınız iletildi! En kısa sürede dönüş yapacağız.</p>
-          </form>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer__grid">
-        <div class="footer__brand">
-          <a href="/" class="nav__logo" style="color:#fff">
-            <img src="logo.png" alt="Egomak Dijital" class="nav__logo-img" />
-          </a>
-          <p>Markanızı dijitalde en iyi şekilde temsil etmek için buradayız.</p>
-        </div>
-        <div class="footer__links">
-          <h4>Hızlı Erişim</h4>
-          <ul>
-            <li><a href="#hizmetler">Hizmetler</a></li>
-            <li><a href="#portfolyo">Portfolyo</a></li>
-            <li><a href="blog/index.html">Blog</a></li>
-            <li><a href="#iletisim">İletişim</a></li>
-          </ul>
-        </div>
-        <div class="footer__links">
-          <h4>Hizmetler</h4>
-          <ul>
-            <li><a href="#hizmetler">Kurumsal Web Sitesi</a></li>
-            <li><a href="#hizmetler">E-Ticaret Sitesi</a></li>
-            <li><a href="#hizmetler">SEO Optimizasyonu</a></li>
-            <li><a href="#hizmetler">İşletme Otomasyonları</a></li>
-          </ul>
-        </div>
-        <div class="footer__links">
-          <h4>Yasal</h4>
-          <ul>
-            <li><a href="/gizlilik-politikasi.html">Gizlilik Politikası</a></li>
-            <li><a href="/aydinlatma-metni.html">Aydınlatma Metni</a></li>
-          </ul>
-        </div>
-        <div class="footer__contact">
-          <h4>İletişim</h4>
-          <a href="tel:+905454298439">+90 545 429 84 39</a>
-          <a href="mailto:egomak2025@gmail.com">egomak2025@gmail.com</a>
-        </div>
-      </div>
-      <!-- Konum bazlı SEO alanı -->
-      <div style="border-top:1px solid rgba(255,255,255,.04);padding:20px 0 0;margin-bottom:16px">
-        <p style="font-size:.72rem;color:#1e293b;line-height:1.8;max-width:900px">
-          Beylikdüzü web tasarım · Beylikdüzü website · Beylikdüzü internet sitesi · Beylikdüzü web sitesi yapımı ·
-          Esenyurt web tasarım · Esenyurt website · Esenyurt internet sitesi · Esenyurt web sitesi ·
-          Avcılar web tasarım · Avcılar website · Büyükçekmece web tasarım · Büyükçekmece website ·
-          Küçükçekmece web tasarım · Bahçeşehir web tasarım · Başakşehir web tasarım ·
-          İstanbul web tasarım · İstanbul website yapımı · İstanbul dijital ajans
-        </p>
-      </div>
-
-      <div class="footer__bottom">
-        <p>&copy; 2026 Egomak Dijital. Tüm hakları saklıdır.</p>
-        <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center">
-          <span style="color:#334155;font-size:.85rem">Web Tasarım & Dijital Çözümler</span>
-          <a href="/gizlilik-politikasi.html" style="color:#475569;font-size:.85rem;text-decoration:none;transition:.2s" onmouseover="this.style.color='#2563eb'" onmouseout="this.style.color='#475569'">Gizlilik Politikası</a>
-          <a href="/aydinlatma-metni.html" style="color:#475569;font-size:.85rem;text-decoration:none;transition:.2s" onmouseover="this.style.color='#2563eb'" onmouseout="this.style.color='#475569'">Aydınlatma Metni</a>
-        </div>
+      <div class="scene" aria-hidden="true">
+        <svg class="px scene__item scene__item--1" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="0" width="4" height="1" fill="#0b0b17"/><rect x="2" y="1" width="2" height="1" fill="#0b0b17"/><rect x="4" y="1" width="4" height="1" fill="#f4f4ff"/><rect x="8" y="1" width="2" height="1" fill="#0b0b17"/><rect x="1" y="2" width="1" height="1" fill="#0b0b17"/><rect x="2" y="2" width="3" height="1" fill="#f4f4ff"/><rect x="5" y="2" width="2" height="1" fill="#0b0b17"/><rect x="7" y="2" width="3" height="1" fill="#f4f4ff"/><rect x="10" y="2" width="1" height="1" fill="#0b0b17"/><rect x="1" y="3" width="1" height="1" fill="#0b0b17"/><rect x="2" y="3" width="2" height="1" fill="#f4f4ff"/><rect x="4" y="3" width="4" height="1" fill="#0b0b17"/><rect x="8" y="3" width="2" height="1" fill="#f4f4ff"/><rect x="10" y="3" width="1" height="1" fill="#0b0b17"/><rect x="0" y="4" width="1" height="1" fill="#0b0b17"/><rect x="1" y="4" width="4" height="1" fill="#f4f4ff"/><rect x="5" y="4" width="2" height="1" fill="#0b0b17"/><rect x="7" y="4" width="4" height="1" fill="#f4f4ff"/><rect x="11" y="4" width="1" height="1" fill="#0b0b17"/><rect x="0" y="5" width="3" height="1" fill="#0b0b17"/><rect x="3" y="5" width="6" height="1" fill="#f4f4ff"/><rect x="9" y="5" width="3" height="1" fill="#0b0b17"/><rect x="0" y="6" width="2" height="1" fill="#0b0b17"/><rect x="2" y="6" width="8" height="1" fill="#f4f4ff"/><rect x="10" y="6" width="2" height="1" fill="#0b0b17"/><rect x="0" y="7" width="1" height="1" fill="#0b0b17"/><rect x="1" y="7" width="10" height="1" fill="#f4f4ff"/><rect x="11" y="7" width="1" height="1" fill="#0b0b17"/><rect x="1" y="8" width="1" height="1" fill="#0b0b17"/><rect x="2" y="8" width="1" height="1" fill="#f4f4ff"/><rect x="3" y="8" width="2" height="1" fill="#0b0b17"/><rect x="5" y="8" width="2" height="1" fill="#f4f4ff"/><rect x="7" y="8" width="2" height="1" fill="#0b0b17"/><rect x="9" y="8" width="1" height="1" fill="#f4f4ff"/><rect x="10" y="8" width="1" height="1" fill="#0b0b17"/><rect x="1" y="9" width="4" height="1" fill="#0b0b17"/><rect x="5" y="9" width="2" height="1" fill="#f4f4ff"/><rect x="7" y="9" width="4" height="1" fill="#0b0b17"/><rect x="2" y="10" width="2" height="1" fill="#0b0b17"/><rect x="4" y="10" width="4" height="1" fill="#f4f4ff"/><rect x="8" y="10" width="2" height="1" fill="#0b0b17"/><rect x="4" y="11" width="4" height="1" fill="#0b0b17"/></svg><svg class="px scene__item scene__item--2" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="1" width="2" height="1" fill="#fb923c"/><rect x="7" y="1" width="2" height="1" fill="#fb923c"/><rect x="2" y="2" width="8" height="1" fill="#fb923c"/><rect x="2" y="3" width="2" height="1" fill="#fb923c"/><rect x="5" y="3" width="2" height="1" fill="#fb923c"/><rect x="8" y="3" width="2" height="1" fill="#fb923c"/><rect x="0" y="4" width="2" height="1" fill="#fb923c"/><rect x="10" y="4" width="2" height="1" fill="#fb923c"/><rect x="0" y="5" width="3" height="1" fill="#fb923c"/><rect x="4" y="5" width="4" height="1" fill="#fb923c"/><rect x="9" y="5" width="3" height="1" fill="#fb923c"/><rect x="0" y="6" width="2" height="1" fill="#fb923c"/><rect x="3" y="6" width="6" height="1" fill="#fb923c"/><rect x="10" y="6" width="2" height="1" fill="#fb923c"/><rect x="2" y="7" width="8" height="1" fill="#fb923c"/><rect x="1" y="8" width="10" height="1" fill="#fb923c"/><rect x="1" y="9" width="10" height="1" fill="#fb923c"/><rect x="2" y="10" width="3" height="1" fill="#fb923c"/><rect x="7" y="10" width="3" height="1" fill="#fb923c"/></svg><svg class="px scene__item scene__item--3" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="1" width="4" height="1" fill="#5eead4"/><rect x="10" y="1" width="1" height="1" fill="#f4f4ff"/><rect x="2" y="2" width="4" height="1" fill="#5eead4"/><rect x="1" y="3" width="4" height="1" fill="#5eead4"/><rect x="1" y="4" width="3" height="1" fill="#5eead4"/><rect x="9" y="4" width="1" height="1" fill="#f4f4ff"/><rect x="0" y="5" width="4" height="1" fill="#5eead4"/><rect x="0" y="6" width="4" height="1" fill="#5eead4"/><rect x="0" y="7" width="5" height="1" fill="#5eead4"/><rect x="1" y="8" width="5" height="1" fill="#5eead4"/><rect x="10" y="8" width="2" height="1" fill="#5eead4"/><rect x="1" y="9" width="11" height="1" fill="#5eead4"/><rect x="2" y="10" width="8" height="1" fill="#5eead4"/><rect x="4" y="11" width="4" height="1" fill="#5eead4"/></svg><svg class="px scene__item scene__item--4" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="0" width="4" height="1" fill="#f472b6"/><rect x="3" y="1" width="6" height="1" fill="#f472b6"/><rect x="2" y="2" width="2" height="1" fill="#f472b6"/><rect x="4" y="2" width="2" height="1" fill="#f4f4ff"/><rect x="6" y="2" width="4" height="1" fill="#f472b6"/><rect x="2" y="3" width="1" height="1" fill="#f472b6"/><rect x="3" y="3" width="2" height="1" fill="#f4f4ff"/><rect x="5" y="3" width="5" height="1" fill="#f472b6"/><rect x="2" y="4" width="1" height="1" fill="#f472b6"/><rect x="3" y="4" width="1" height="1" fill="#f4f4ff"/><rect x="4" y="4" width="6" height="1" fill="#f472b6"/><rect x="2" y="5" width="8" height="1" fill="#f472b6"/><rect x="2" y="6" width="8" height="1" fill="#f472b6"/><rect x="2" y="7" width="8" height="1" fill="#be185d"/><rect x="2" y="8" width="8" height="1" fill="#fcd9b6"/><rect x="2" y="9" width="8" height="1" fill="#fcd9b6"/><rect x="2" y="10" width="8" height="1" fill="#fcd9b6"/><rect x="2" y="11" width="8" height="1" fill="#fcd9b6"/></svg><svg class="px scene__item scene__item--5" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="2" height="1" fill="#f4f4ff"/><rect x="10" y="0" width="2" height="1" fill="#f4f4ff"/><rect x="1" y="1" width="2" height="1" fill="#f4f4ff"/><rect x="9" y="1" width="2" height="1" fill="#f4f4ff"/><rect x="2" y="2" width="2" height="1" fill="#f4f4ff"/><rect x="8" y="2" width="2" height="1" fill="#f4f4ff"/><rect x="3" y="3" width="2" height="1" fill="#f4f4ff"/><rect x="7" y="3" width="2" height="1" fill="#f4f4ff"/><rect x="4" y="4" width="4" height="1" fill="#f4f4ff"/><rect x="5" y="5" width="2" height="1" fill="#facc15"/><rect x="4" y="6" width="4" height="1" fill="#f4f4ff"/><rect x="2" y="7" width="3" height="1" fill="#facc15"/><rect x="7" y="7" width="3" height="1" fill="#facc15"/><rect x="1" y="8" width="1" height="1" fill="#facc15"/><rect x="4" y="8" width="1" height="1" fill="#facc15"/><rect x="7" y="8" width="1" height="1" fill="#facc15"/><rect x="10" y="8" width="1" height="1" fill="#facc15"/><rect x="1" y="9" width="1" height="1" fill="#facc15"/><rect x="4" y="9" width="1" height="1" fill="#facc15"/><rect x="7" y="9" width="1" height="1" fill="#facc15"/><rect x="10" y="9" width="1" height="1" fill="#facc15"/><rect x="1" y="10" width="1" height="1" fill="#facc15"/><rect x="4" y="10" width="1" height="1" fill="#facc15"/><rect x="7" y="10" width="1" height="1" fill="#facc15"/><rect x="10" y="10" width="1" height="1" fill="#facc15"/><rect x="2" y="11" width="2" height="1" fill="#facc15"/><rect x="8" y="11" width="2" height="1" fill="#facc15"/></svg><svg class="px scene__item scene__item--6" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="0" width="2" height="1" fill="#a78bfa"/><rect x="5" y="1" width="2" height="1" fill="#a78bfa"/><rect x="4" y="2" width="4" height="1" fill="#a78bfa"/><rect x="4" y="3" width="1" height="1" fill="#a78bfa"/><rect x="5" y="3" width="2" height="1" fill="#f4f4ff"/><rect x="7" y="3" width="1" height="1" fill="#a78bfa"/><rect x="0" y="4" width="4" height="1" fill="#a78bfa"/><rect x="4" y="4" width="2" height="1" fill="#f4f4ff"/><rect x="6" y="4" width="6" height="1" fill="#a78bfa"/><rect x="1" y="5" width="10" height="1" fill="#a78bfa"/><rect x="2" y="6" width="8" height="1" fill="#a78bfa"/><rect x="3" y="7" width="6" height="1" fill="#a78bfa"/><rect x="3" y="8" width="6" height="1" fill="#a78bfa"/><rect x="2" y="9" width="4" height="1" fill="#a78bfa"/><rect x="7" y="9" width="3" height="1" fill="#a78bfa"/><rect x="2" y="10" width="2" height="1" fill="#a78bfa"/><rect x="8" y="10" width="2" height="1" fill="#a78bfa"/><rect x="1" y="11" width="2" height="1" fill="#a78bfa"/><rect x="9" y="11" width="2" height="1" fill="#a78bfa"/></svg>
+        <svg class="px scene__dev" viewBox="0 0 32 18" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="0" width="8" height="1" fill="#6d28d9"/><rect x="9" y="1" width="10" height="1" fill="#6d28d9"/><rect x="9" y="2" width="1" height="1" fill="#6d28d9"/><rect x="10" y="2" width="8" height="1" fill="#fcd9b6"/><rect x="18" y="2" width="1" height="1" fill="#6d28d9"/><rect x="9" y="3" width="1" height="1" fill="#6d28d9"/><rect x="10" y="3" width="1" height="1" fill="#fcd9b6"/><rect x="11" y="3" width="2" height="1" fill="#0b0b17"/><rect x="13" y="3" width="2" height="1" fill="#fcd9b6"/><rect x="15" y="3" width="2" height="1" fill="#0b0b17"/><rect x="17" y="3" width="1" height="1" fill="#fcd9b6"/><rect x="18" y="3" width="1" height="1" fill="#6d28d9"/><rect x="9" y="4" width="10" height="1" fill="#fcd9b6"/><rect x="10" y="5" width="3" height="1" fill="#fcd9b6"/><rect x="13" y="5" width="2" height="1" fill="#c2410c"/><rect x="15" y="5" width="3" height="1" fill="#fcd9b6"/><rect x="11" y="6" width="6" height="1" fill="#fcd9b6"/><rect x="23" y="6" width="8" height="1" fill="#475569"/><rect x="8" y="7" width="12" height="1" fill="#a78bfa"/><rect x="23" y="7" width="1" height="1" fill="#475569"/><rect x="24" y="7" width="6" height="1" fill="#38bdf8"/><rect x="30" y="7" width="1" height="1" fill="#475569"/><rect x="7" y="8" width="14" height="1" fill="#a78bfa"/><rect x="23" y="8" width="1" height="1" fill="#475569"/><rect x="24" y="8" width="1" height="1" fill="#38bdf8"/><rect x="25" y="8" width="2" height="1" fill="#4ade80"/><rect x="27" y="8" width="3" height="1" fill="#38bdf8"/><rect x="30" y="8" width="1" height="1" fill="#475569"/><rect x="6" y="9" width="16" height="1" fill="#a78bfa"/><rect x="23" y="9" width="1" height="1" fill="#475569"/><rect x="24" y="9" width="6" height="1" fill="#38bdf8"/><rect x="30" y="9" width="1" height="1" fill="#475569"/><rect x="6" y="10" width="3" height="1" fill="#a78bfa"/><rect x="10" y="10" width="8" height="1" fill="#a78bfa"/><rect x="19" y="10" width="3" height="1" fill="#a78bfa"/><rect x="23" y="10" width="1" height="1" fill="#475569"/><rect x="24" y="10" width="1" height="1" fill="#38bdf8"/><rect x="25" y="10" width="3" height="1" fill="#4ade80"/><rect x="28" y="10" width="2" height="1" fill="#38bdf8"/><rect x="30" y="10" width="1" height="1" fill="#475569"/><rect x="6" y="11" width="3" height="1" fill="#a78bfa"/><rect x="10" y="11" width="8" height="1" fill="#a78bfa"/><rect x="19" y="11" width="3" height="1" fill="#fcd9b6"/><rect x="22" y="11" width="2" height="1" fill="#475569"/><rect x="24" y="11" width="6" height="1" fill="#38bdf8"/><rect x="30" y="11" width="1" height="1" fill="#475569"/><rect x="6" y="12" width="3" height="1" fill="#fcd9b6"/><rect x="10" y="12" width="8" height="1" fill="#a78bfa"/><rect x="21" y="12" width="10" height="1" fill="#475569"/><rect x="0" y="13" width="32" height="1" fill="#a16207"/><rect x="0" y="14" width="32" height="1" fill="#facc15"/><rect x="2" y="15" width="2" height="1" fill="#a16207"/><rect x="28" y="15" width="2" height="1" fill="#a16207"/><rect x="2" y="16" width="2" height="1" fill="#a16207"/><rect x="28" y="16" width="2" height="1" fill="#a16207"/><rect x="2" y="17" width="2" height="1" fill="#a16207"/><rect x="28" y="17" width="2" height="1" fill="#a16207"/></svg>
+        <div class="scene__ground"></div>
       </div>
     </div>
-  </footer>
+  </section>
 
-  <!-- Çerez Banner -->
-  <div class="cookie-banner" id="cookieBanner">
-    <div class="cookie-banner__inner">
-      <div class="cookie-banner__text">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20" style="flex-shrink:0;color:#94a3b8"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
-        <span>Bu web sitesi, deneyiminizi geliştirmek için çerezler kullanır. <a href="/gizlilik-politikasi.html">Daha fazla bilgi</a></span>
+  <section class="section" id="uygulamalar">
+    <div class="wrap">
+      <p class="eyebrow">// PORTFOLYO</p>
+      <h2>Geliştirdiğimiz uygulamalar</h2>
+      <p class="lead">Hepsini biz geliştirdik. Her uygulamanın kendi tanıtım, destek ve yasal sayfaları var.</p>
+      <div class="filters" role="group" aria-label="Platform filtresi">
+        <button type="button" data-filter="all" aria-pressed="true">Tümü</button>
+        <button type="button" data-filter="ios" aria-pressed="false">iOS</button>
+        <button type="button" data-filter="android" aria-pressed="false">Android</button>
       </div>
-      <button class="cookie-banner__btn" id="cookieAccept">Kabul Et</button>
-    </div>
+      <div class="grid"><article class="card" style="--accent:#4ade80" data-platforms="ios android">
+  <div class="card__top">
+    <img src="/assets/apps/futbolcu-bul/icon.jpg" alt="Futbolcu Bul - Quiz simgesi" width="72" height="72" loading="lazy" />
+    <svg class="px card__sprite" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="0" width="4" height="1" fill="#0b0b17"/><rect x="2" y="1" width="2" height="1" fill="#0b0b17"/><rect x="4" y="1" width="4" height="1" fill="#f4f4ff"/><rect x="8" y="1" width="2" height="1" fill="#0b0b17"/><rect x="1" y="2" width="1" height="1" fill="#0b0b17"/><rect x="2" y="2" width="3" height="1" fill="#f4f4ff"/><rect x="5" y="2" width="2" height="1" fill="#0b0b17"/><rect x="7" y="2" width="3" height="1" fill="#f4f4ff"/><rect x="10" y="2" width="1" height="1" fill="#0b0b17"/><rect x="1" y="3" width="1" height="1" fill="#0b0b17"/><rect x="2" y="3" width="2" height="1" fill="#f4f4ff"/><rect x="4" y="3" width="4" height="1" fill="#0b0b17"/><rect x="8" y="3" width="2" height="1" fill="#f4f4ff"/><rect x="10" y="3" width="1" height="1" fill="#0b0b17"/><rect x="0" y="4" width="1" height="1" fill="#0b0b17"/><rect x="1" y="4" width="4" height="1" fill="#f4f4ff"/><rect x="5" y="4" width="2" height="1" fill="#0b0b17"/><rect x="7" y="4" width="4" height="1" fill="#f4f4ff"/><rect x="11" y="4" width="1" height="1" fill="#0b0b17"/><rect x="0" y="5" width="3" height="1" fill="#0b0b17"/><rect x="3" y="5" width="6" height="1" fill="#f4f4ff"/><rect x="9" y="5" width="3" height="1" fill="#0b0b17"/><rect x="0" y="6" width="2" height="1" fill="#0b0b17"/><rect x="2" y="6" width="8" height="1" fill="#f4f4ff"/><rect x="10" y="6" width="2" height="1" fill="#0b0b17"/><rect x="0" y="7" width="1" height="1" fill="#0b0b17"/><rect x="1" y="7" width="10" height="1" fill="#f4f4ff"/><rect x="11" y="7" width="1" height="1" fill="#0b0b17"/><rect x="1" y="8" width="1" height="1" fill="#0b0b17"/><rect x="2" y="8" width="1" height="1" fill="#f4f4ff"/><rect x="3" y="8" width="2" height="1" fill="#0b0b17"/><rect x="5" y="8" width="2" height="1" fill="#f4f4ff"/><rect x="7" y="8" width="2" height="1" fill="#0b0b17"/><rect x="9" y="8" width="1" height="1" fill="#f4f4ff"/><rect x="10" y="8" width="1" height="1" fill="#0b0b17"/><rect x="1" y="9" width="4" height="1" fill="#0b0b17"/><rect x="5" y="9" width="2" height="1" fill="#f4f4ff"/><rect x="7" y="9" width="4" height="1" fill="#0b0b17"/><rect x="2" y="10" width="2" height="1" fill="#0b0b17"/><rect x="4" y="10" width="4" height="1" fill="#f4f4ff"/><rect x="8" y="10" width="2" height="1" fill="#0b0b17"/><rect x="4" y="11" width="4" height="1" fill="#0b0b17"/></svg>
   </div>
+  <p class="card__cat">Futbol Bilgi Oyunu</p>
+  <h3><a href="/uygulamalar/futbolcu-bul/">Futbolcu Bul - Quiz</a></h3>
+  <p class="card__text">Futbolcunun kariyerini tahmin et, futbol bilgini test et.</p>
+  <div class="chips"><span class="chip">iOS</span><span class="chip">Android</span></div>
+  <div class="card__links">
+    <a href="/uygulamalar/futbolcu-bul/">İncele →</a>
+    <a href="/uygulamalar/futbolcu-bul/destek.html">Destek</a>
+    <a href="/uygulamalar/futbolcu-bul/gizlilik.html">Gizlilik</a>
+  </div>
+</article>
+<article class="card" style="--accent:#fb923c" data-platforms="ios android">
+  <div class="card__top">
+    <img src="/assets/apps/mypet/icon.jpg" alt="MyPet simgesi" width="72" height="72" loading="lazy" />
+    <svg class="px card__sprite" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="1" width="2" height="1" fill="#fb923c"/><rect x="7" y="1" width="2" height="1" fill="#fb923c"/><rect x="2" y="2" width="8" height="1" fill="#fb923c"/><rect x="2" y="3" width="2" height="1" fill="#fb923c"/><rect x="5" y="3" width="2" height="1" fill="#fb923c"/><rect x="8" y="3" width="2" height="1" fill="#fb923c"/><rect x="0" y="4" width="2" height="1" fill="#fb923c"/><rect x="10" y="4" width="2" height="1" fill="#fb923c"/><rect x="0" y="5" width="3" height="1" fill="#fb923c"/><rect x="4" y="5" width="4" height="1" fill="#fb923c"/><rect x="9" y="5" width="3" height="1" fill="#fb923c"/><rect x="0" y="6" width="2" height="1" fill="#fb923c"/><rect x="3" y="6" width="6" height="1" fill="#fb923c"/><rect x="10" y="6" width="2" height="1" fill="#fb923c"/><rect x="2" y="7" width="8" height="1" fill="#fb923c"/><rect x="1" y="8" width="10" height="1" fill="#fb923c"/><rect x="1" y="9" width="10" height="1" fill="#fb923c"/><rect x="2" y="10" width="3" height="1" fill="#fb923c"/><rect x="7" y="10" width="3" height="1" fill="#fb923c"/></svg>
+  </div>
+  <p class="card__cat">Evcil Hayvan Asistanı</p>
+  <h3><a href="/uygulamalar/mypet/">MyPet</a></h3>
+  <p class="card__text">Yapay zekâ ile fotoğrafları dönüştür, bakım önerileri al, gelişimi takip et.</p>
+  <div class="chips"><span class="chip">iOS</span><span class="chip">Android</span></div>
+  <div class="card__links">
+    <a href="/uygulamalar/mypet/">İncele →</a>
+    <a href="/uygulamalar/mypet/destek.html">Destek</a>
+    <a href="/uygulamalar/mypet/gizlilik.html">Gizlilik</a>
+  </div>
+</article>
+<article class="card" style="--accent:#5eead4" data-platforms="ios">
+  <div class="card__top">
+    <img src="/assets/apps/minik-takip/icon.jpg" alt="Minik Takip simgesi" width="72" height="72" loading="lazy" />
+    <svg class="px card__sprite" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="1" width="4" height="1" fill="#5eead4"/><rect x="10" y="1" width="1" height="1" fill="#f4f4ff"/><rect x="2" y="2" width="4" height="1" fill="#5eead4"/><rect x="1" y="3" width="4" height="1" fill="#5eead4"/><rect x="1" y="4" width="3" height="1" fill="#5eead4"/><rect x="9" y="4" width="1" height="1" fill="#f4f4ff"/><rect x="0" y="5" width="4" height="1" fill="#5eead4"/><rect x="0" y="6" width="4" height="1" fill="#5eead4"/><rect x="0" y="7" width="5" height="1" fill="#5eead4"/><rect x="1" y="8" width="5" height="1" fill="#5eead4"/><rect x="10" y="8" width="2" height="1" fill="#5eead4"/><rect x="1" y="9" width="11" height="1" fill="#5eead4"/><rect x="2" y="10" width="8" height="1" fill="#5eead4"/><rect x="4" y="11" width="4" height="1" fill="#5eead4"/></svg>
+  </div>
+  <p class="card__cat">Bebek Takibi</p>
+  <h3><a href="/uygulamalar/minik-takip/">Minik Takip</a></h3>
+  <p class="card__text">Bebeğinin günlük rutinini eşinle birlikte takip et.</p>
+  <div class="chips"><span class="chip">iOS</span></div>
+  <div class="card__links">
+    <a href="/uygulamalar/minik-takip/">İncele →</a>
+    <a href="/uygulamalar/minik-takip/destek.html">Destek</a>
+    <a href="/uygulamalar/minik-takip/gizlilik.html">Gizlilik</a>
+  </div>
+</article>
+<article class="card" style="--accent:#f472b6" data-platforms="ios">
+  <div class="card__top">
+    <img src="/assets/apps/manivue/icon.jpg" alt="Manivue simgesi" width="72" height="72" loading="lazy" />
+    <svg class="px card__sprite" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="0" width="4" height="1" fill="#f472b6"/><rect x="3" y="1" width="6" height="1" fill="#f472b6"/><rect x="2" y="2" width="2" height="1" fill="#f472b6"/><rect x="4" y="2" width="2" height="1" fill="#f4f4ff"/><rect x="6" y="2" width="4" height="1" fill="#f472b6"/><rect x="2" y="3" width="1" height="1" fill="#f472b6"/><rect x="3" y="3" width="2" height="1" fill="#f4f4ff"/><rect x="5" y="3" width="5" height="1" fill="#f472b6"/><rect x="2" y="4" width="1" height="1" fill="#f472b6"/><rect x="3" y="4" width="1" height="1" fill="#f4f4ff"/><rect x="4" y="4" width="6" height="1" fill="#f472b6"/><rect x="2" y="5" width="8" height="1" fill="#f472b6"/><rect x="2" y="6" width="8" height="1" fill="#f472b6"/><rect x="2" y="7" width="8" height="1" fill="#be185d"/><rect x="2" y="8" width="8" height="1" fill="#fcd9b6"/><rect x="2" y="9" width="8" height="1" fill="#fcd9b6"/><rect x="2" y="10" width="8" height="1" fill="#fcd9b6"/><rect x="2" y="11" width="8" height="1" fill="#fcd9b6"/></svg>
+  </div>
+  <p class="card__cat">AI Tırnak Tasarımı</p>
+  <h3><a href="/uygulamalar/manivue/">Manivue</a></h3>
+  <p class="card__text">Hayalindeki manikürü sürmeden önce kendi elinde gör.</p>
+  <div class="chips"><span class="chip">iOS</span></div>
+  <div class="card__links">
+    <a href="/uygulamalar/manivue/">İncele →</a>
+    <a href="/uygulamalar/manivue/destek.html">Destek</a>
+    <a href="/uygulamalar/manivue/gizlilik.html">Gizlilik</a>
+  </div>
+</article>
+<article class="card" style="--accent:#facc15" data-platforms="android">
+  <div class="card__top">
+    <img src="/assets/apps/stylescan/icon.png" alt="StyleScan simgesi" width="72" height="72" loading="lazy" />
+    <svg class="px card__sprite" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="2" height="1" fill="#f4f4ff"/><rect x="10" y="0" width="2" height="1" fill="#f4f4ff"/><rect x="1" y="1" width="2" height="1" fill="#f4f4ff"/><rect x="9" y="1" width="2" height="1" fill="#f4f4ff"/><rect x="2" y="2" width="2" height="1" fill="#f4f4ff"/><rect x="8" y="2" width="2" height="1" fill="#f4f4ff"/><rect x="3" y="3" width="2" height="1" fill="#f4f4ff"/><rect x="7" y="3" width="2" height="1" fill="#f4f4ff"/><rect x="4" y="4" width="4" height="1" fill="#f4f4ff"/><rect x="5" y="5" width="2" height="1" fill="#facc15"/><rect x="4" y="6" width="4" height="1" fill="#f4f4ff"/><rect x="2" y="7" width="3" height="1" fill="#facc15"/><rect x="7" y="7" width="3" height="1" fill="#facc15"/><rect x="1" y="8" width="1" height="1" fill="#facc15"/><rect x="4" y="8" width="1" height="1" fill="#facc15"/><rect x="7" y="8" width="1" height="1" fill="#facc15"/><rect x="10" y="8" width="1" height="1" fill="#facc15"/><rect x="1" y="9" width="1" height="1" fill="#facc15"/><rect x="4" y="9" width="1" height="1" fill="#facc15"/><rect x="7" y="9" width="1" height="1" fill="#facc15"/><rect x="10" y="9" width="1" height="1" fill="#facc15"/><rect x="1" y="10" width="1" height="1" fill="#facc15"/><rect x="4" y="10" width="1" height="1" fill="#facc15"/><rect x="7" y="10" width="1" height="1" fill="#facc15"/><rect x="10" y="10" width="1" height="1" fill="#facc15"/><rect x="2" y="11" width="2" height="1" fill="#facc15"/><rect x="8" y="11" width="2" height="1" fill="#facc15"/></svg>
+  </div>
+  <p class="card__cat">AI Stil Analizi</p>
+  <h3><a href="/uygulamalar/stylescan/">StyleScan</a></h3>
+  <p class="card__text">Yüz şekline göre saç, sakal ve renk analizi yapan kişisel stil rehberin.</p>
+  <div class="chips"><span class="chip">Android</span></div>
+  <div class="card__links">
+    <a href="/uygulamalar/stylescan/">İncele →</a>
+    <a href="/uygulamalar/stylescan/destek.html">Destek</a>
+    <a href="/uygulamalar/stylescan/gizlilik.html">Gizlilik</a>
+  </div>
+</article>
+<article class="card" style="--accent:#a78bfa" data-platforms="android">
+  <div class="card__top">
+    <img src="/assets/apps/baby-moments/icon.png" alt="Baby Moments simgesi" width="72" height="72" loading="lazy" />
+    <svg class="px card__sprite" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="0" width="2" height="1" fill="#a78bfa"/><rect x="5" y="1" width="2" height="1" fill="#a78bfa"/><rect x="4" y="2" width="4" height="1" fill="#a78bfa"/><rect x="4" y="3" width="1" height="1" fill="#a78bfa"/><rect x="5" y="3" width="2" height="1" fill="#f4f4ff"/><rect x="7" y="3" width="1" height="1" fill="#a78bfa"/><rect x="0" y="4" width="4" height="1" fill="#a78bfa"/><rect x="4" y="4" width="2" height="1" fill="#f4f4ff"/><rect x="6" y="4" width="6" height="1" fill="#a78bfa"/><rect x="1" y="5" width="10" height="1" fill="#a78bfa"/><rect x="2" y="6" width="8" height="1" fill="#a78bfa"/><rect x="3" y="7" width="6" height="1" fill="#a78bfa"/><rect x="3" y="8" width="6" height="1" fill="#a78bfa"/><rect x="2" y="9" width="4" height="1" fill="#a78bfa"/><rect x="7" y="9" width="3" height="1" fill="#a78bfa"/><rect x="2" y="10" width="2" height="1" fill="#a78bfa"/><rect x="8" y="10" width="2" height="1" fill="#a78bfa"/><rect x="1" y="11" width="2" height="1" fill="#a78bfa"/><rect x="9" y="11" width="2" height="1" fill="#a78bfa"/></svg>
+  </div>
+  <p class="card__cat">AI Bebek Fotoğrafı</p>
+  <h3><a href="/uygulamalar/baby-moments/">Baby Moments</a></h3>
+  <p class="card__text">Bebeğinin fotoğraflarını yapay zekâ ile özel anılara dönüştür.</p>
+  <div class="chips"><span class="chip">Android</span></div>
+  <div class="card__links">
+    <a href="/uygulamalar/baby-moments/">İncele →</a>
+    <a href="/uygulamalar/baby-moments/destek.html">Destek</a>
+    <a href="/uygulamalar/baby-moments/gizlilik.html">Gizlilik</a>
+  </div>
+</article></div>
+      <p class="more"><a href="https://apps.apple.com/in/developer/ahmet-gokhan-tasoz/id1845695795" target="_blank" rel="noopener">App Store geliştirici sayfamız →</a></p>
+    </div>
+  </section>
 
-  <!-- Floating WhatsApp Butonu -->
-  <a href="https://wa.me/905454298439?text=Merhaba%2C%20web%20sitesi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="WhatsApp ile yaz">
-    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.535 5.858L.057 23.7a.75.75 0 00.919.938l5.998-1.47A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.75 9.75 0 01-4.964-1.355l-.356-.214-3.696.906.937-3.598-.232-.372A9.75 9.75 0 1112 21.75z"/></svg>
-    <span>WhatsApp</span>
-  </a>
+  <section class="section section--alt" id="hakkimizda">
+    <div class="wrap">
+      <p class="eyebrow">// NE YAPIYORUZ</p>
+      <h2>Fikirden mağazaya</h2>
+      <p class="lead">Egomak Dijital, Ahmet Gökhan Taşöz tarafından yürütülen bir mobil uygulama stüdyosudur.</p>
+      <div class="grid grid--3">
+        <div class="box"><svg class="px box__px" viewBox="0 0 11 8" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="0" width="1" height="1" fill="#4ade80"/><rect x="8" y="0" width="1" height="1" fill="#4ade80"/><rect x="3" y="1" width="1" height="1" fill="#4ade80"/><rect x="7" y="1" width="1" height="1" fill="#4ade80"/><rect x="2" y="2" width="7" height="1" fill="#4ade80"/><rect x="1" y="3" width="2" height="1" fill="#4ade80"/><rect x="4" y="3" width="3" height="1" fill="#4ade80"/><rect x="8" y="3" width="2" height="1" fill="#4ade80"/><rect x="0" y="4" width="11" height="1" fill="#4ade80"/><rect x="0" y="5" width="1" height="1" fill="#4ade80"/><rect x="2" y="5" width="7" height="1" fill="#4ade80"/><rect x="10" y="5" width="1" height="1" fill="#4ade80"/><rect x="0" y="6" width="1" height="1" fill="#4ade80"/><rect x="2" y="6" width="1" height="1" fill="#4ade80"/><rect x="8" y="6" width="1" height="1" fill="#4ade80"/><rect x="10" y="6" width="1" height="1" fill="#4ade80"/><rect x="3" y="7" width="2" height="1" fill="#4ade80"/><rect x="6" y="7" width="2" height="1" fill="#4ade80"/></svg><h3>iOS & Android</h3><p>Telefonda hızlı, sade ve anlaşılır mobil deneyimler geliştiriyoruz.</p></div>
+        <div class="box"><svg class="px box__px" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="0" width="2" height="1" fill="#a78bfa"/><rect x="5" y="1" width="2" height="1" fill="#a78bfa"/><rect x="4" y="2" width="4" height="1" fill="#a78bfa"/><rect x="4" y="3" width="1" height="1" fill="#a78bfa"/><rect x="5" y="3" width="2" height="1" fill="#f4f4ff"/><rect x="7" y="3" width="1" height="1" fill="#a78bfa"/><rect x="0" y="4" width="4" height="1" fill="#a78bfa"/><rect x="4" y="4" width="2" height="1" fill="#f4f4ff"/><rect x="6" y="4" width="6" height="1" fill="#a78bfa"/><rect x="1" y="5" width="10" height="1" fill="#a78bfa"/><rect x="2" y="6" width="8" height="1" fill="#a78bfa"/><rect x="3" y="7" width="6" height="1" fill="#a78bfa"/><rect x="3" y="8" width="6" height="1" fill="#a78bfa"/><rect x="2" y="9" width="4" height="1" fill="#a78bfa"/><rect x="7" y="9" width="3" height="1" fill="#a78bfa"/><rect x="2" y="10" width="2" height="1" fill="#a78bfa"/><rect x="8" y="10" width="2" height="1" fill="#a78bfa"/><rect x="1" y="11" width="2" height="1" fill="#a78bfa"/><rect x="9" y="11" width="2" height="1" fill="#a78bfa"/></svg><h3>Yapay zekâ özellikleri</h3><p>Fotoğraf dönüştürme, stil analizi, tasarım fikirleri ve asistan özellikleri.</p></div>
+        <div class="box"><svg class="px box__px" viewBox="0 0 9 8" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="0" width="2" height="1" fill="#f472b6"/><rect x="6" y="0" width="2" height="1" fill="#f472b6"/><rect x="0" y="1" width="1" height="1" fill="#f472b6"/><rect x="1" y="1" width="1" height="1" fill="#f4f4ff"/><rect x="2" y="1" width="2" height="1" fill="#f472b6"/><rect x="5" y="1" width="4" height="1" fill="#f472b6"/><rect x="0" y="2" width="7" height="1" fill="#f472b6"/><rect x="7" y="2" width="1" height="1" fill="#be185d"/><rect x="8" y="2" width="1" height="1" fill="#f472b6"/><rect x="0" y="3" width="7" height="1" fill="#f472b6"/><rect x="7" y="3" width="1" height="1" fill="#be185d"/><rect x="8" y="3" width="1" height="1" fill="#f472b6"/><rect x="1" y="4" width="5" height="1" fill="#f472b6"/><rect x="6" y="4" width="1" height="1" fill="#be185d"/><rect x="7" y="4" width="1" height="1" fill="#f472b6"/><rect x="2" y="5" width="3" height="1" fill="#f472b6"/><rect x="5" y="5" width="1" height="1" fill="#be185d"/><rect x="6" y="5" width="1" height="1" fill="#f472b6"/><rect x="3" y="6" width="1" height="1" fill="#f472b6"/><rect x="4" y="6" width="1" height="1" fill="#be185d"/><rect x="5" y="6" width="1" height="1" fill="#f472b6"/><rect x="4" y="7" width="1" height="1" fill="#f472b6"/></svg><h3>Yayın & destek</h3><p>Uygulamaları mağazalarda yayınlıyor, güncelliyor ve kullanıcılarına destek veriyoruz.</p></div>
+      </div>
+    </div>
+  </section>
 
-  <script src="assets/js/main.js"></script>
+  <section class="section" id="iletisim">
+    <div class="wrap">
+      <div class="contact">
+        <svg class="px contact__px" viewBox="0 0 12 8" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="12" height="1" fill="#f4f4ff"/><rect x="0" y="1" width="1" height="1" fill="#f4f4ff"/><rect x="1" y="1" width="1" height="1" fill="#a78bfa"/><rect x="2" y="1" width="8" height="1" fill="#f4f4ff"/><rect x="10" y="1" width="1" height="1" fill="#a78bfa"/><rect x="11" y="1" width="1" height="1" fill="#f4f4ff"/><rect x="0" y="2" width="2" height="1" fill="#f4f4ff"/><rect x="2" y="2" width="1" height="1" fill="#a78bfa"/><rect x="3" y="2" width="6" height="1" fill="#f4f4ff"/><rect x="9" y="2" width="1" height="1" fill="#a78bfa"/><rect x="10" y="2" width="2" height="1" fill="#f4f4ff"/><rect x="0" y="3" width="3" height="1" fill="#f4f4ff"/><rect x="3" y="3" width="1" height="1" fill="#a78bfa"/><rect x="4" y="3" width="4" height="1" fill="#f4f4ff"/><rect x="8" y="3" width="1" height="1" fill="#a78bfa"/><rect x="9" y="3" width="3" height="1" fill="#f4f4ff"/><rect x="0" y="4" width="4" height="1" fill="#f4f4ff"/><rect x="4" y="4" width="1" height="1" fill="#a78bfa"/><rect x="5" y="4" width="2" height="1" fill="#f4f4ff"/><rect x="7" y="4" width="1" height="1" fill="#a78bfa"/><rect x="8" y="4" width="4" height="1" fill="#f4f4ff"/><rect x="0" y="5" width="5" height="1" fill="#f4f4ff"/><rect x="5" y="5" width="2" height="1" fill="#a78bfa"/><rect x="7" y="5" width="5" height="1" fill="#f4f4ff"/><rect x="0" y="6" width="12" height="1" fill="#f4f4ff"/><rect x="0" y="7" width="12" height="1" fill="#f4f4ff"/></svg>
+        <h2>İletişim</h2>
+        <p>Soru, öneri, destek talebi veya iş birliği için bize e-posta gönderin.</p>
+        <a class="btn btn--big" href="mailto:dilgoktas@gmail.com">dilgoktas@gmail.com</a>
+      </div>
+    </div>
+  </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div>
+        <a href="/" class="logo"><svg class="px logo__px" viewBox="0 0 11 8" shape-rendering="crispEdges" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="0" width="1" height="1" fill="#4ade80"/><rect x="8" y="0" width="1" height="1" fill="#4ade80"/><rect x="3" y="1" width="1" height="1" fill="#4ade80"/><rect x="7" y="1" width="1" height="1" fill="#4ade80"/><rect x="2" y="2" width="7" height="1" fill="#4ade80"/><rect x="1" y="3" width="2" height="1" fill="#4ade80"/><rect x="4" y="3" width="3" height="1" fill="#4ade80"/><rect x="8" y="3" width="2" height="1" fill="#4ade80"/><rect x="0" y="4" width="11" height="1" fill="#4ade80"/><rect x="0" y="5" width="1" height="1" fill="#4ade80"/><rect x="2" y="5" width="7" height="1" fill="#4ade80"/><rect x="10" y="5" width="1" height="1" fill="#4ade80"/><rect x="0" y="6" width="1" height="1" fill="#4ade80"/><rect x="2" y="6" width="1" height="1" fill="#4ade80"/><rect x="8" y="6" width="1" height="1" fill="#4ade80"/><rect x="10" y="6" width="1" height="1" fill="#4ade80"/><rect x="3" y="7" width="2" height="1" fill="#4ade80"/><rect x="6" y="7" width="2" height="1" fill="#4ade80"/></svg><span>EGOMAK<b>DİJİTAL</b></span></a>
+        <p>iOS ve Android için mobil uygulamalar geliştiriyoruz.</p>
+        <p><a href="mailto:dilgoktas@gmail.com">dilgoktas@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Uygulamalar</h4>
+        <ul><li><a href="/uygulamalar/futbolcu-bul/">Futbolcu Bul - Quiz</a></li><li><a href="/uygulamalar/mypet/">MyPet</a></li><li><a href="/uygulamalar/minik-takip/">Minik Takip</a></li><li><a href="/uygulamalar/manivue/">Manivue</a></li><li><a href="/uygulamalar/stylescan/">StyleScan</a></li><li><a href="/uygulamalar/baby-moments/">Baby Moments</a></li></ul>
+      </div>
+      <div>
+        <h4>Yasal & Destek</h4>
+        <ul>
+          <li><a href="/gizlilik-politikasi.html">Gizlilik Politikası</a></li>
+          <li><a href="/aydinlatma-metni.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="/kullanim-kosullari.html">Kullanım Koşulları</a></li>
+          <li><a href="/yasal.html">Uygulama Yasal Sayfaları</a></li>
+          <li><a href="/destek.html">Destek Merkezi</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="wrap footer__copy">© 2026 Egomak Dijital · Ahmet Gökhan Taşöz. Tüm hakları saklıdır.</p>
+  </footer>
+  <script src="/assets/js/main.js"></script>
 </body>
 </html>

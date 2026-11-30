@@ -1,166 +1,67 @@
-// ===========================
-// EGOMAK DİJİTAL — MAIN.JS
-// ===========================
+document.documentElement.classList.add('js');
 
-// Header scroll effect
-const header = document.getElementById('header');
-window.addEventListener('scroll', () => {
-  header.classList.toggle('scrolled', window.scrollY > 20);
-});
+// Mobil menü
+const burger = document.querySelector('.burger');
+const menu = document.getElementById('menu');
+function setMenu(open) {
+  menu.classList.toggle('open', open);
+  burger.setAttribute('aria-expanded', String(open));
+}
+burger.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
 
-// Hamburger menu
-const hamburger = document.getElementById('hamburger');
-const navMenu = document.getElementById('navMenu');
-hamburger.addEventListener('click', () => {
-  navMenu.classList.toggle('open');
-  const spans = hamburger.querySelectorAll('span');
-  if (navMenu.classList.contains('open')) {
-    spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
-    spans[1].style.opacity = '0';
-    spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
-  } else {
-    spans[0].style.transform = '';
-    spans[1].style.opacity = '';
-    spans[2].style.transform = '';
-  }
-});
-
-// Close menu on link click
-document.querySelectorAll('.nav__link').forEach(link => {
-  link.addEventListener('click', () => {
-    navMenu.classList.remove('open');
-    hamburger.querySelectorAll('span').forEach(s => {
-      s.style.transform = ''; s.style.opacity = '';
-    });
+// Platform filtresi
+const filterButtons = document.querySelectorAll('[data-filter]');
+filterButtons.forEach((btn) => btn.addEventListener('click', () => {
+  filterButtons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+  const f = btn.dataset.filter;
+  document.querySelectorAll('.card').forEach((card) => {
+    card.hidden = f !== 'all' && !card.dataset.platforms.split(' ').includes(f);
   });
-});
+}));
 
-// Portfolio filter
-const filterBtns = document.querySelectorAll('.filter-btn');
-const portfolioCards = document.querySelectorAll('.portfolio-card');
-
-filterBtns.forEach(btn => {
-  btn.addEventListener('click', () => {
-    filterBtns.forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    const filter = btn.dataset.filter;
-    portfolioCards.forEach(card => {
-      const match = filter === 'all' || card.dataset.category === filter;
-      card.style.display = match ? '' : 'none';
-    });
-  });
-});
-
-// Fade-in on scroll
-const fadeEls = document.querySelectorAll(
-  '.service-card, .portfolio-card, .blog-card, .process-step, .why-list li, .contact-item'
-);
-fadeEls.forEach(el => el.classList.add('fade-in'));
-
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.12 });
-
-fadeEls.forEach(el => observer.observe(el));
-
-// Cookie Banner
-const cookieBanner = document.getElementById('cookieBanner');
-const cookieAccept = document.getElementById('cookieAccept');
-if (cookieBanner) {
-  if (!localStorage.getItem('egomak_cookie_consent')) {
-    setTimeout(() => cookieBanner.classList.add('visible'), 1200);
-  }
-  if (cookieAccept) {
-    cookieAccept.addEventListener('click', () => {
-      localStorage.setItem('egomak_cookie_consent', '1');
-      cookieBanner.classList.remove('visible');
-    });
-  }
+// Yasal sayfalarda dil seçimi (?lang=en ile doğrudan İngilizce açılır)
+const docs = document.querySelectorAll('[data-lang]');
+const langButtons = document.querySelectorAll('[data-setlang]');
+function setLang(lang) {
+  docs.forEach((d) => { d.hidden = d.dataset.lang !== lang; });
+  langButtons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setlang === lang)));
+  document.documentElement.lang = lang;
+}
+if (docs.length) {
+  setLang(new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'tr');
+  langButtons.forEach((b) => b.addEventListener('click', () => {
+    setLang(b.dataset.setlang);
+    history.replaceState(null, '', b.dataset.setlang === 'en' ? '?lang=en' : location.pathname);
+  }));
 }
 
-// Contact form — Formspree
-const form = document.getElementById('contactForm');
-if (form) {
-  // _replyto alanını email ile senkronize et
-  const emailInput = document.getElementById('email');
-  const replyto    = document.getElementById('replyto');
-  if (emailInput && replyto) {
-    emailInput.addEventListener('input', () => { replyto.value = emailInput.value; });
-  }
-
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    const name    = document.getElementById('name').value.trim();
-    const email   = document.getElementById('email').value.trim();
-    const message = document.getElementById('message').value.trim();
-
-    const kvkk = document.getElementById('kvkkConsent');
-    if (!name || !email || !message) {
-      alert('Lütfen ad soyad, e-posta ve mesaj alanlarını doldurun.');
-      return;
+// Piksel yıldızlı gökyüzü
+const sky = document.getElementById('sky');
+if (sky) {
+  const ctx = sky.getContext('2d');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let stars = [];
+  const resize = () => {
+    sky.width = Math.ceil(sky.clientWidth / 4);
+    sky.height = Math.ceil(sky.clientHeight / 4);
+    stars = Array.from({ length: Math.round((sky.width * sky.height) / 700) }, () => ({
+      x: Math.floor(Math.random() * sky.width),
+      y: Math.floor(Math.random() * sky.height),
+      phase: Math.random() * Math.PI * 2,
+      color: ['#e8e8f6', '#a78bfa', '#4ade80', '#38bdf8'][Math.floor(Math.random() * 4)],
+    }));
+    draw(0);
+  };
+  const draw = (t) => {
+    ctx.clearRect(0, 0, sky.width, sky.height);
+    for (const s of stars) {
+      ctx.globalAlpha = 0.2 + 0.5 * Math.abs(Math.sin(s.phase + t / 900));
+      ctx.fillStyle = s.color;
+      ctx.fillRect(s.x, s.y, 1, 1);
     }
-    if (kvkk && !kvkk.checked) {
-      alert('Devam etmek için Aydınlatma Metni\'ni kabul etmeniz gerekmektedir.');
-      kvkk.focus();
-      return;
-    }
-
-    const btn  = document.getElementById('submitBtn');
-    const note = document.getElementById('formNote');
-    const success = document.getElementById('formSuccess');
-
-    btn.disabled = true;
-    btn.textContent = 'Gönderiliyor...';
-
-    try {
-      const res = await fetch(form.action, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { 'Accept': 'application/json' }
-      });
-
-      if (res.ok) {
-        form.reset();
-        btn.style.display = 'none';
-        note.style.display = 'none';
-        success.style.display = 'block';
-      } else {
-        btn.disabled = false;
-        btn.textContent = 'Mesaj Gönder';
-        alert('Bir hata oluştu. Lütfen doğrudan egomak2025@gmail.com adresine yazın.');
-      }
-    } catch {
-      btn.disabled = false;
-      btn.textContent = 'Mesaj Gönder';
-      alert('Bağlantı hatası. Lütfen tekrar deneyin.');
-    }
-  });
+  };
+  resize();
+  addEventListener('resize', resize);
+  if (!still) setInterval(() => draw(performance.now()), 160);
 }
-
-// Smooth scroll for anchor links
-document.querySelectorAll('a[href^="#"]').forEach(a => {
-  a.addEventListener('click', e => {
-    const target = document.querySelector(a.getAttribute('href'));
-    if (target) {
-      e.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  });
-});
-
-// Active nav link on scroll
-const sections = document.querySelectorAll('section[id]');
-window.addEventListener('scroll', () => {
-  let current = '';
-  sections.forEach(s => {
-    if (window.scrollY >= s.offsetTop - 120) current = s.id;
-  });
-  document.querySelectorAll('.nav__link').forEach(link => {
-    link.classList.toggle('active', link.getAttribute('href') === `#${current}`);
-  });
-});
