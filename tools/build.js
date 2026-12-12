@@ -6,7 +6,6 @@ const apps = require('./apps');
 const ROOT = path.join(__dirname, '..');
 const SITE = 'https://www.egomakdijital.com';
 const BRAND = 'Egomak Dijital';
-const DEV = 'Ahmet Gökhan Taşöz';
 const MAIL = 'dilgoktas@gmail.com';
 const APPSTORE_DEV = 'https://apps.apple.com/in/developer/ahmet-gokhan-tasoz/id1845695795';
 const UPDATED = ['30 Kasım 2026', 'November 30, 2026'];
@@ -134,7 +133,7 @@ ${body}
         </ul>
       </div>
     </div>
-    <p class="wrap footer__copy">© 2026 ${BRAND} · ${DEV}. Tüm hakları saklıdır.</p>
+    <p class="wrap footer__copy">© 2026 ${BRAND}. Tüm hakları saklıdır.</p>
   </footer>
   <script src="/assets/js/main.js"></script>
 </body>
@@ -272,7 +271,7 @@ ${kmCard}</div>
     <div class="wrap">
       <p class="eyebrow">// NE YAPIYORUZ</p>
       <h2>Fikirden mağazaya</h2>
-      <p class="lead">${BRAND}, ${DEV} tarafından yürütülen bir mobil uygulama stüdyosudur.</p>
+      <p class="lead">${BRAND}, bağımsız bir mobil uygulama stüdyosudur.</p>
       <div class="grid grid--3">
         <div class="box">${sprite('invader', 'box__px')}<h3>iOS & Android</h3><p>Telefonda hızlı, sade ve anlaşılır mobil deneyimler geliştiriyoruz.</p></div>
         <div class="box">${sprite('star', 'box__px')}<h3>Yapay zekâ özellikleri</h3><p>Fotoğraf dönüştürme, stil analizi, tasarım fikirleri ve asistan özellikleri.</p></div>
@@ -297,7 +296,7 @@ ${kmCard}</div>
 const L = (pair, i) => pair[i];
 const ul = (items, i) => `<ul>${items.map((x) => `<li>${L(x, i)}</li>`).join('')}</ul>`;
 const sections = (list) => list.map(([h, content], n) => `<h2>${n + 1}. ${h}</h2>${content}`).join('\n');
-const contactP = (i) => `<p>${i ? 'Developer' : 'Geliştirici'}: ${DEV} (${BRAND})<br />${i ? 'Email' : 'E-posta'}: <a href="${mail()}">${MAIL}</a></p>`;
+const contactP = (i) => `<p>${i ? 'Developer' : 'Geliştirici'}: ${BRAND}<br />${i ? 'Email' : 'E-posta'}: <a href="${mail()}">${MAIL}</a></p>`;
 
 function doc({ rel, url, title, desc, accent, crumbs, render }) {
   const lang = (i, code) => `<article class="prose" lang="${code}" data-lang="${code}">
@@ -400,7 +399,7 @@ for (const a of apps) {
     crumbs: crumbs('Gizlilik Politikası'),
     render: {
       title: [`${esc(a.name)} Gizlilik Politikası`, `${esc(a.name)} Privacy Policy`],
-      body: (i) => `<p>${i ? `This policy explains how personal data is handled when you use the ${esc(a.name)} app, developed by ${DEV} (“we”).` : `Bu politika, ${DEV} (“biz”) tarafından geliştirilen ${esc(a.name)} uygulamasını kullanırken kişisel verilerin nasıl işlendiğini açıklar.`}</p>
+      body: (i) => `<p>${i ? `This policy explains how personal data is handled when you use the ${esc(a.name)} app, developed by ${BRAND} (“we”).` : `Bu politika, ${BRAND} (“biz”) tarafından geliştirilen ${esc(a.name)} uygulamasını kullanırken kişisel verilerin nasıl işlendiğini açıklar.`}</p>
       ${sections([
         [['Veri sorumlusu ve iletişim', 'Data controller and contact'][i], contactP(i)],
         [['İşlenen veriler', 'Data we process'][i], ul(lg.data, i)],
@@ -585,7 +584,7 @@ kmPage('Gizlilik', 'gizlilik', 'Gizlilik Politikası ve KVKK Aydınlatma Metni',
   <p>Bu metin, Kuva-yi Milliye iOS oyununu kullanırken kişisel verilerinin nasıl işlendiğini açıklar. Oyun ücretsizdir ve <strong>reklam içermez</strong>; verilerin satılmaz, takip (tracking) yapılmaz.</p>
 
   <h2>1. Veri sorumlusu</h2>
-  <p>Ahmet Gökhan Taşöz (bireysel geliştirici)<br />E-posta: ${kmMail()}</p>
+  <p>Egomak Dijital<br />E-posta: ${kmMail()}</p>
 
   <h2>2. Hangi verileri topluyoruz?</h2>
   <p>Veri yalnızca giriş yaparsan veya ilerlemeni bulutta saklamak istersen işlenir:</p>
