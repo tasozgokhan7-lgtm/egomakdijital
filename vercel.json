@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/kuvayimilliye/destek", "destination": "/kuvayimilliye/destek.html" },
+    { "source": "/kuvayimilliye/gizlilik", "destination": "/kuvayimilliye/gizlilik.html" },
+    { "source": "/kuvayimilliye/hesap-silme", "destination": "/kuvayimilliye/hesap-silme.html" }
+  ]
+}

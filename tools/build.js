@@ -18,7 +18,7 @@ const mail = (subject) => `mailto:${MAIL}${subject ? '?subject=' + encodeURIComp
 const PAL = {
   k: '#0b0b17', w: '#f4f4ff', g: '#4ade80', G: '#16a34a', o: '#fb923c', O: '#c2410c',
   t: '#5eead4', T: '#0d9488', p: '#f472b6', P: '#be185d', y: '#facc15', Y: '#a16207',
-  v: '#a78bfa', V: '#6d28d9', b: '#38bdf8', s: '#fcd9b6', n: '#475569',
+  v: '#a78bfa', V: '#6d28d9', b: '#38bdf8', s: '#fcd9b6', n: '#475569', r: '#e11d2e', d: '#7f1d1d',
 };
 const SPRITES = {
   ball: ['....kkkk....', '..kkwwwwkk..', '.kwwwkkwwwk.', '.kwwkkkkwwk.', 'kwwwwkkwwwwk', 'kkkwwwwwwkkk', 'kkwwwwwwwwkk', 'kwwwwwwwwwwk', '.kwkkwwkkwk.', '.kkkkwwkkkk.', '..kkwwwwkk..', '....kkkk....'],
@@ -27,6 +27,7 @@ const SPRITES = {
   nail: ['....pppp....', '...pppppp...', '..ppwwpppp..', '..pwwppppp..', '..pwpppppp..', '..pppppppp..', '..pppppppp..', '..PPPPPPPP..', '..ssssssss..', '..ssssssss..', '..ssssssss..', '..ssssssss..'],
   scissors: ['ww........ww', '.ww......ww.', '..ww....ww..', '...ww..ww...', '....wwww....', '.....yy.....', '....wwww....', '..yyy..yyy..', '.y..y..y..y.', '.y..y..y..y.', '.y..y..y..y.', '..yy....yy..'],
   star: ['.....vv.....', '.....vv.....', '....vvvv....', '....vwwv....', 'vvvvwwvvvvvv', '.vvvvvvvvvv.', '..vvvvvvvv..', '...vvvvvv...', '...vvvvvv...', '..vvvv.vvv..', '..vv....vv..', '.vv......vv.'],
+  flag: ['rrrrrrrrrrrr', 'rrwwwrrrrrrr', 'rwrrrrwrrrrr', 'wrrrrrwwrrrr', 'wrrrrrrwrrrr', 'wrrrrrwwrrrr', 'rwrrrrwrrrrr', 'rrwwwrrrrrrr', 'rrrrrrrrrrrr'],
   invader: ['..g.....g..', '...g...g...', '..ggggggg..', '.gg.ggg.gg.', 'ggggggggggg', 'g.ggggggg.g', 'g.g.....g.g', '...gg.gg...'],
   mail: ['wwwwwwwwwwww', 'wvwwwwwwwwvw', 'wwvwwwwwwvww', 'wwwvwwwwvwww', 'wwwwvwwvwwww', 'wwwwwvvwwwww', 'wwwwwwwwwwww', 'wwwwwwwwwwww'],
   heart: ['.pp...pp.', 'pwpp.pppp', 'pppppppPp', 'pppppppPp', '.pppppPp.', '..pppPp..', '...pPp...', '....p....'],
@@ -157,6 +158,50 @@ const storeButtons = (a) => `<div class="stores">
 const platforms = (a) => [a.ios && 'ios', a.android && 'android'].filter(Boolean);
 const platformChips = (a) => platforms(a).map((p) => `<span class="chip">${p === 'ios' ? 'iOS' : 'Android'}</span>`).join('');
 
+
+// ---------- Kuva-yi Milliye (yazılı, tek dilli sayfalar) ----------
+const KM = { name: 'Kuva-yi Milliye', color: '#f2c14e', dir: '/kuvayimilliye', logo: '/assets/apps/kuvayimilliye/logo.webp' };
+const kmCard = `<article class="card" style="--accent:${KM.color}" data-platforms="ios">
+  <div class="card__top">
+    <img src="${KM.logo}" alt="${KM.name} logosu" width="72" height="72" loading="lazy" />
+    ${sprite('flag', 'card__sprite')}
+  </div>
+  <p class="card__cat">Tarihî Hikâye Oyunu</p>
+  <h3><a href="${KM.dir}/destek">${KM.name}</a></h3>
+  <p class="card__text">Çanakkale’den Cumhuriyet’e uzanan, kararları senin verdiğin tarihî bir hikâye oyunu.</p>
+  <div class="chips"><span class="chip">iOS</span><span class="chip chip--muted">Yakında</span></div>
+  <div class="card__links">
+    <a href="${KM.dir}/destek">Destek</a>
+    <a href="${KM.dir}/gizlilik">Gizlilik</a>
+    <a href="${KM.dir}/hesap-silme">Hesap silme</a>
+  </div>
+</article>`;
+
+function kmPage(leaf, slug, title, desc, bodyHtml) {
+  write(`kuvayimilliye/${slug}.html`, layout({
+    title: `${title} | ${KM.name} | ${BRAND}`,
+    desc,
+    url: `${KM.dir}/${slug}`,
+    accent: KM.color,
+    body: `<div class="wrap page">
+      <p class="crumbs"><a href="/">Ana sayfa</a> / ${KM.name} / ${leaf}</p>
+      <div class="km-head">
+        <img src="${KM.logo}" alt="${KM.name} logosu" width="96" height="96" />
+        <div><p class="eyebrow">KUVA-Yİ MİLLİYE · iOS</p><h1>${title}</h1></div>
+      </div>
+      <article class="prose">
+        ${bodyHtml}
+      </article>
+      <nav class="subnav" aria-label="${KM.name} sayfaları">
+        <a href="${KM.dir}/destek">Destek</a>
+        <a href="${KM.dir}/gizlilik">Gizlilik Politikası ve KVKK</a>
+        <a href="${KM.dir}/hesap-silme">Hesap Silme</a>
+      </nav>
+    </div>`,
+  }));
+}
+const kmMail = (subject) => `<a href="${mail(subject)}">${MAIL}</a>`;
+
 // ---------- Ana sayfa ----------
 const card = (a) => `<article class="card" style="--accent:${a.color}" data-platforms="${platforms(a).join(' ')}">
   <div class="card__top">
@@ -217,7 +262,8 @@ write('index.html', layout({
         <button type="button" data-filter="ios" aria-pressed="false">iOS</button>
         <button type="button" data-filter="android" aria-pressed="false">Android</button>
       </div>
-      <div class="grid">${apps.map(card).join('\n')}</div>
+      <div class="grid">${apps.map(card).join('\n')}
+${kmCard}</div>
       <p class="more"><a href="${APPSTORE_DEV}" target="_blank" rel="noopener">App Store geliştirici sayfamız →</a></p>
     </div>
   </section>
@@ -454,7 +500,13 @@ write('yasal.html', layout({
         <li><a href="${base(a)}/kullanim-kosullari.html">Kullanım Koşulları</a></li>
         <li><a href="${base(a)}/veri-silme.html">${a.legal.hasAccount ? 'Hesap & Veri Silme' : 'Veri Silme'}</a></li>
         <li><a href="${base(a)}/destek.html">Destek</a></li>
-      </ul></div>`).join('')}</div>
+      </ul></div>`).join('')}
+    <div class="box" style="--accent:${KM.color}">${sprite('flag', 'box__px')}<h3>${KM.name}</h3>
+      <ul class="links">
+        <li><a href="${KM.dir}/gizlilik">Gizlilik Politikası ve KVKK</a></li>
+        <li><a href="${KM.dir}/hesap-silme">Hesap Silme</a></li>
+        <li><a href="${KM.dir}/destek">Destek</a></li>
+      </ul></div></div>
   </div>`,
 }));
 
@@ -511,6 +563,90 @@ doc({
   },
 });
 
+
+// ---------- Kuva-yi Milliye sayfaları ----------
+kmPage('Destek', 'destek', 'Kuva-yi Milliye Destek', 'Kuva-yi Milliye oyunu için destek, sık sorulan sorular ve iletişim.', `
+  <p>Kuva-yi Milliye; Çanakkale’den Cumhuriyet’e uzanan, kararları oyuncunun verdiği tarihî bir hikâye oyunudur. iOS için geliştirilmiştir. İlk sürüm ücretsizdir ve reklam içermez.</p>
+  <h2>İletişim</h2>
+  <p>Destek, öneri ve hata bildirimleri için bize yaz:</p>
+  <p><a class="btn" href="${mail('Kuva-yi Milliye Destek')}">✉ ${MAIL}</a></p>
+  <p class="small">Mesajına iPhone modelini, iOS sürümünü ve mümkünse bir ekran görüntüsünü ekle. Şifre gönderme.</p>
+  <h2>Sık sorulan sorular</h2>
+  <details><summary>Hesap açmak zorunlu mu?</summary><p>Hayır. Oyun girişsiz de oynanabilir.</p></details>
+  <details><summary>İlerlemem kaybolur mu?</summary><p>Giriş yaparsan ilerlemen bulutta saklanır; telefonunu değiştirsen bile geri gelir. Girişsiz oynarsan ilerleme yalnızca bu cihazda durur.</p></details>
+  <details><summary>Hesabımı nasıl silerim?</summary><p><a href="${KM.dir}/hesap-silme">Hesap silme sayfasındaki</a> adımları izleyebilirsin.</p></details>
+  <details><summary>Bir hata buldum, ne yapayım?</summary><p>${kmMail('Kuva-yi Milliye Hata Bildirimi')} adresine hatayı anlatan bir e-posta gönder.</p></details>
+  <h2>Yasal</h2>
+  <p><a href="${KM.dir}/gizlilik">Gizlilik Politikası ve KVKK Aydınlatma Metni</a></p>
+`);
+
+kmPage('Gizlilik', 'gizlilik', 'Gizlilik Politikası ve KVKK Aydınlatma Metni', 'Kuva-yi Milliye oyununun gizlilik politikası ve 6698 sayılı KVKK kapsamında aydınlatma metni.', `
+  <p class="updated">Yürürlük tarihi: 12 Aralık 2026</p>
+  <p>Bu metin, Kuva-yi Milliye iOS oyununu kullanırken kişisel verilerinin nasıl işlendiğini açıklar. Oyun ücretsizdir ve <strong>reklam içermez</strong>; verilerin satılmaz, takip (tracking) yapılmaz.</p>
+
+  <h2>1. Veri sorumlusu</h2>
+  <p>Ahmet Gökhan Taşöz (bireysel geliştirici)<br />E-posta: ${kmMail()}</p>
+
+  <h2>2. Hangi verileri topluyoruz?</h2>
+  <p>Veri yalnızca giriş yaparsan veya ilerlemeni bulutta saklamak istersen işlenir:</p>
+  <ul>
+    <li><strong>E-posta adresi:</strong> e-postayla, Apple ile veya Google ile girişte. Apple ile girişte e-postanı gizlemeyi seçebilirsin.</li>
+    <li><strong>Hesap kimliği:</strong> rastgele bir kullanıcı numarası. Girişsiz oynayanlara da anonim bir numara verilir.</li>
+    <li><strong>Oyun verileri:</strong> oyun ilerlemen, verdiğin kararlar ve puanların.</li>
+  </ul>
+  <h2>3. Neleri toplamıyoruz?</h2>
+  <p>Konum, rehber, fotoğraf ve reklam kimliği toplanmaz. Reklam ve takip yoktur. Kişisel verilerin üçüncü kişilere satılmaz.</p>
+
+  <h2>4. İşleme amaçları</h2>
+  <ul>
+    <li>İlerlemeni bulutta saklamak ve cihazlar arasında taşımak,</li>
+    <li>Destek taleplerine yanıt vermek.</li>
+  </ul>
+
+  <h2>5. Hukuki sebep</h2>
+  <p>Verilerin, oyunun sunulması için gerekli olduğundan sözleşmenin ifası ve açık rızan (KVKK madde 5) hukuki sebeplerine dayanılarak işlenir.</p>
+
+  <h2>6. Hizmet sağlayıcılar ve yurt dışına aktarım</h2>
+  <ul>
+    <li><strong>Supabase:</strong> veritabanı ve kimlik doğrulama hizmeti. Sunucular <strong>Güney Kore’de (Seul)</strong> bulunur.</li>
+    <li><strong>Apple ve Google:</strong> yalnızca “Apple ile giriş” ve “Google ile giriş” seçeneklerinde, kendi gizlilik politikalarına göre kimlik doğrulama için kullanılır.</li>
+  </ul>
+  <p>Bu nedenle bulut kaydını kullandığında verilerin <strong>yurt dışına aktarılır</strong> (KVKK madde 9). Giriş yaparak veya bulut kaydını kullanarak bu aktarıma açık rıza vermiş olursun. Dilediğin zaman hesabını silerek verilerini kaldırabilirsin.</p>
+
+  <h2>7. Saklama süresi</h2>
+  <p>Verilerin hesabın silinene kadar saklanır. Hesap silindiğinde bütün verilerin kalıcı olarak silinir. <a href="${KM.dir}/hesap-silme">Hesap silme adımları</a></p>
+
+  <h2>8. Haklarınız (KVKK madde 11)</h2>
+  <p>Kişisel verilerinin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, silinmesini veya yok edilmesini isteme, bu işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme, otomatik sistemlerle analiz edilmesi sonucu aleyhine bir sonuca itiraz etme ve kanuna aykırı işleme nedeniyle zararının giderilmesini talep etme haklarına sahipsin.</p>
+  <p>Başvuruların için ${kmMail('KVKK Başvurusu')} adresine yazabilirsin. Başvurularına en geç 30 gün içinde yanıt veririz.</p>
+
+  <h2>9. Çocuklar</h2>
+  <p>Oyun 13 yaşın altındaki çocuklara yönelik değildir. Bilerek 13 yaş altındaki çocuklardan kişisel veri toplamayız.</p>
+
+  <h2>10. Değişiklikler</h2>
+  <p>Bu metni zaman zaman güncelleyebiliriz. Oyuna ileride Apple üzerinden uygulama içi satın alma eklenebilir; eklendiğinde bu metin buna göre güncellenir. Güncel sürüm her zaman bu sayfada yayınlanır.</p>
+`);
+
+kmPage('Hesap Silme', 'hesap-silme', 'Hesap Silme', 'Kuva-yi Milliye hesabını ve verilerini nasıl sileceğini öğren.', `
+  <h2>Uygulama içinden sil</h2>
+  <ol>
+    <li>Ana menüyü aç.</li>
+    <li><strong>AYARLAR</strong> bölümüne gir.</li>
+    <li><strong>HESABI SİL</strong> seçeneğine dokun.</li>
+    <li>Açılan uyarıyı onayla.</li>
+  </ol>
+  <p>Hesabın, bulut kayıtların ve verdiğin kararlar <strong>hemen ve kalıcı olarak</strong> silinir. Bu işlem <strong>geri alınamaz</strong>.</p>
+
+  <h2>Uygulamaya erişemiyorsan</h2>
+  <p>Hesabına bağlı e-posta adresinden ${kmMail('Hesap silme talebi')} adresine <strong>“Hesap silme talebi”</strong> konulu bir e-posta gönder. Talebin en geç <strong>30 gün</strong> içinde yerine getirilir.</p>
+  <p><a class="btn" href="${mail('Hesap silme talebi')}">✉ Silme talebi gönder</a></p>
+
+  <h2>Girişsiz oynayanlar</h2>
+  <p>Girişsiz oynadıysan verilerin yalnızca kendi cihazında ve anonim numaranda durur. Uygulamayı silmen yeterlidir.</p>
+
+  <p class="small">Daha fazla bilgi için <a href="${KM.dir}/gizlilik">Gizlilik Politikası</a> sayfasına bak.</p>
+`);
+
 // ---------- 404, favicon, sitemap ----------
 write('404.html', layout({
   title: `Sayfa bulunamadı | ${BRAND}`, desc: 'Sayfa bulunamadı.', url: null,
@@ -520,10 +656,11 @@ write('404.html', layout({
 write('favicon.svg', sprite('invader').replace('class="px "', '').replace('viewBox="0 0 11 8"', 'viewBox="-1 -2.5 13 13"').replace('<rect', '<rect x="-1" y="-2.5" width="13" height="13" fill="#0b0b17"/><rect'));
 
 const urls = ['/', '/destek.html', '/yasal.html', '/gizlilik-politikasi.html', '/aydinlatma-metni.html', '/kullanim-kosullari.html',
+  `${KM.dir}/destek`, `${KM.dir}/gizlilik`, `${KM.dir}/hesap-silme`,
   ...apps.flatMap((a) => ['/', '/destek.html', '/gizlilik.html', '/kullanim-kosullari.html', '/veri-silme.html'].map((p) => base(a) + p))];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>2026-11-30</lastmod></url>`).join('\n')}
+${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>2026-12-12</lastmod></url>`).join('\n')}
 </urlset>
 `);
 
