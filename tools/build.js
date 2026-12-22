@@ -7,7 +7,6 @@ const ROOT = path.join(__dirname, '..');
 const SITE = 'https://www.egomakdijital.com';
 const BRAND = 'Egomak Dijital';
 const MAIL = 'dilgoktas@gmail.com';
-const APPSTORE_DEV = 'https://apps.apple.com/in/developer/ahmet-gokhan-tasoz/id1845695795';
 const UPDATED = ['30 Kasım 2026', 'November 30, 2026'];
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
@@ -263,7 +262,6 @@ write('index.html', layout({
       </div>
       <div class="grid">${apps.map(card).join('\n')}
 ${kmCard}</div>
-      <p class="more"><a href="${APPSTORE_DEV}" target="_blank" rel="noopener">App Store geliştirici sayfamız →</a></p>
     </div>
   </section>
 
@@ -659,7 +657,7 @@ const urls = ['/', '/destek.html', '/yasal.html', '/gizlilik-politikasi.html', '
   ...apps.flatMap((a) => ['/', '/destek.html', '/gizlilik.html', '/kullanim-kosullari.html', '/veri-silme.html'].map((p) => base(a) + p))];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>2026-12-12</lastmod></url>`).join('\n')}
+${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>2026-12-23</lastmod></url>`).join('\n')}
 </urlset>
 `);
 
